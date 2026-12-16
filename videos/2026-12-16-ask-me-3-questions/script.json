@@ -1,0 +1,51 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "s": 0,
+   "x": "Your AI gives vague answers because it's guessing.",
+   "gap": 0.25
+  },
+  {
+   "s": 1,
+   "x": "Ask for an email to your boss, and you get this.",
+   "gap": 0.18
+  },
+  {
+   "s": 1,
+   "x": "Polite, empty, useless.",
+   "gap": 0.35
+  },
+  {
+   "s": 2,
+   "x": "So add one line.",
+   "gap": 0.2
+  },
+  {
+   "s": 2,
+   "x": "Before you answer, ask me three questions.",
+   "gap": 0.45
+  },
+  {
+   "s": 3,
+   "x": "Now it stops guessing, and asks what you need, by when, and in what tone.",
+   "gap": 0.35
+  },
+  {
+   "s": 4,
+   "x": "You reply in ten seconds.",
+   "gap": 0.25
+  },
+  {
+   "s": 4,
+   "x": "And this time, the email says something.",
+   "gap": 0.5
+  },
+  {
+   "s": 5,
+   "x": "Save that line, and add it to your next big request.",
+   "gap": 0.9
+  }
+ ]
+}

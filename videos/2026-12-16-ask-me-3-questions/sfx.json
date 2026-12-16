@@ -1,0 +1,47 @@
+[
+ {
+  "type": "thud",
+  "cue": 0,
+  "at": 0.5
+ },
+ {
+  "type": "typing",
+  "cue": 4
+ },
+ {
+  "type": "pop",
+  "cue": 4,
+  "at": 1,
+  "plus": 0.2,
+  "f": 700
+ },
+ {
+  "type": "pop",
+  "cue": 5,
+  "at": 0.36
+ },
+ {
+  "type": "pop",
+  "cue": 5,
+  "at": 0.6
+ },
+ {
+  "type": "pop",
+  "cue": 5,
+  "at": 0.76
+ },
+ {
+  "type": "pop",
+  "cue": 6,
+  "plus": 0.1
+ },
+ {
+  "type": "pop",
+  "cue": 7,
+  "plus": 0.1
+ },
+ {
+  "type": "pop",
+  "cue": 8
+ }
+]
