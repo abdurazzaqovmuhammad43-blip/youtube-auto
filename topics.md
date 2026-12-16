@@ -1,6 +1,6 @@
 # Topics (first unticked one is next)
 - [x] Before you answer, ask me 3 questions
-- [ ] Turn messy notes into a clean table: paste the notes and name the columns you want
+- [x] Turn messy notes into a clean table: paste the notes and name the columns you want
 - [ ] Make AI quiz you before an exam: one question at a time, wait for my answer, then explain
 - [ ] Summarize a long PDF without missing the point: say who you are and what decision you must make
 - [ ] Catch AI when it makes things up: ask it to mark what it is unsure of and what to verify, then check the source

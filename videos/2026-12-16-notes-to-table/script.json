@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.08,"lines":[
+{"s":0,"x":"Three tasks are hiding in these notes.","gap":0.2},
+{"s":0,"x":"Good luck finding them.","gap":0.35},
+{"s":1,"x":"Don't ask AI for a summary.","gap":0.15},
+{"s":1,"x":"Ask for a table, and name the columns.","gap":0.2},
+{"s":1,"x":"Task, owner, deadline.","gap":0.3},
+{"s":1,"x":"Then add: if it's missing, write \"not stated\".","say":"Then add: if it's missing, write, not stated.","gap":0.4},
+{"s":2,"x":"Now every task gets its own row.","gap":0.5},
+{"s":2,"x":"And look: nobody set a date for the venue.","gap":0.35},
+{"s":3,"x":"That's your next question.","gap":0.5},
+{"s":4,"x":"Save this prompt for your next meeting.","gap":1.0}]}

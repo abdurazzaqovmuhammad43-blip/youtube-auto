@@ -1,0 +1,60 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Cav;src:url(../../../tools/fonts/caveat-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFC93C;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#cap{position:absolute;left:70px;top:215px;width:890px;font-size:88px;line-height:1.08;font-weight:800;letter-spacing:-2px;z-index:9}
+#cap span{display:inline-block;margin-right:.24em}
+#note{position:absolute;left:70px;top:540px;width:890px;height:920px;background:#FFFDF6 repeating-linear-gradient(#0000 0 108px,#18182922 108px 111px);padding:24px 50px 0 60px;font:700 74px/111px Cav;transform-origin:0 0;border-radius:6px}
+#note div{white-space:nowrap}
+#note .k{border-radius:8px;padding:0 6px;margin:0 -6px;background:linear-gradient(#FFC93C,#FFC93C) no-repeat 0 60%/0% 78%}
+#ask{position:absolute;left:70px;top:1010px;width:890px;height:450px;background:#181829;color:#FFFDF6;border-radius:40px;padding:40px 48px;font-size:52px;line-height:1.3;font-weight:600}
+#ask b{color:#FFC93C;font-weight:800}
+#tab{position:absolute;left:70px;top:1000px;width:890px;height:460px;background:#FFFDF6;border-radius:32px;overflow:hidden}
+.h,.c{position:absolute;display:flex;align-items:center;font-size:48px;font-weight:700;white-space:nowrap;padding-left:32px}
+.h{background:#181829;color:#FFC93C;height:112px;top:0;font-size:44px}
+.ln{position:absolute;left:0;width:890px;height:4px;background:#18182922}
+.fly{position:absolute;left:0;top:0;white-space:nowrap;transform-origin:0 50%;z-index:5;font-weight:700;font-size:48px}
+#q{position:absolute;left:70px;top:560px;width:890px;background:#FF5C38;color:#181829;border-radius:44px 44px 44px 8px;padding:52px 54px;font-size:80px;line-height:1.14;font-weight:800;letter-spacing:-1.5px;transform-origin:0 100%}
+#end{position:absolute;left:70px;top:580px;width:890px}
+#end .p{background:#181829;color:#FFFDF6;border-radius:44px;padding:60px 56px;font-size:68px;line-height:1.2;font-weight:700;letter-spacing:-1px}#end b{color:#FFC93C}
+#end .n{margin-top:60px;display:flex;align-items:center;gap:26px;font-size:72px;font-weight:800;letter-spacing:-1px}
+</style><div id=cap></div>
+<div id=note><div>team mtg, long one!!</div><div><span class=k>Anna</span> does <span class=k>slides</span>, by <span class=k>Thursday</span></div><div class=j>coffee machine broken again</div><div><span class=k>Omar</span> to <span class=k>call venue</span> (when??)</div><div class=j>did anyone book parking?</div><div class=j>budget is tight, ask Sam</div><div><span class=k>invoice</span>: <span class=k>Lena</span>, <span class=k>Friday</span>!</div></div>
+<div id=ask><div id=a1>Turn these notes into a table.</div><div id=a2 style="margin-top:16px">Columns: <b id=c1>task,</b> <b id=c2>owner,</b> <b id=c3>deadline.</b></div><div id=a3 style="margin-top:16px"></div></div>
+<div id=tab></div><div id=flys></div>
+<div id=q>Omar, when will you call the venue?</div>
+<div id=end><div class=p>Turn these notes into a table. Columns: <b>task, owner, deadline.</b> If something is missing, write <b>"not stated".</b></div><div class=n><canvas id=lg width=150 height=150></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},L=(a,b,k)=>a+(b-a)*k;
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.3;x.translate(20,10);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const X=[0,330,570,890],H=112,R=116;
+$('#tab').innerHTML=['Task','Owner','Deadline'].map((h,i)=>`<div class=h style="left:${X[i]}px;width:${X[i+1]-X[i]}px">${h}</div>`).join('')+[1,2].map(i=>`<div class=ln style="top:${H+R*i}px"></div>`).join('')+`<div id=ns style="position:absolute;left:${X[2]+14}px;top:${H+R+14}px;width:292px;height:${R-28}px;border-radius:20px;background:#FF5C38;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:800">not stated</div>`;
+// source chip index -> row, col, label
+const F=[[1,0,1,'Anna'],[1,0,0,'Slides',1],[2,0,2,'Thursday'],[3,1,1,'Omar'],[4,1,0,'Call venue'],[5,2,0,'Invoice'],[6,2,1,'Lena'],[7,2,2,'Friday']].map((f,i)=>({k:i,r:f[1],c:f[2],x:f[3]}));
+$('#flys').innerHTML=F.map(f=>`<div class=fly>${f.x}</div>`).join('');
+const LINE='If something is missing, write "not stated".';let last=-1;
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const c=C[i],w=c.x.split(' ');
+ if(i!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=i}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=(i==0&&j<3)?1:.22+.78*cl((t-ts)/.08)});
+ const s=c.s,sh=(q,v)=>$(q).style.display=v?'':'none';
+ sh('#note',s<=2);sh('#ask',s==1);sh('#tab',s==2||s==3);sh('#flys',s==2||s==3);sh('#q',s==3);sh('#end',s==4);
+ // the page of notes shrinks to make room for the prompt
+ const m=io((t-C[3].a+.4)/.55),k=L(1,.46,m);$('#note').style.transform=`translate(${L(0,235,m)}px,${L(0,0,m)}px) rotate(${L(-1.2,-2.5,m)}deg) scale(${k})`;
+ if(s==1){const y=eo((t-C[3].a+.1)/.4);$('#ask').style.transform=`translateY(${(1-y)*1000}px)`;
+  const q=C[4],p=cl((t-q.a)/(q.b-q.a));['#c1','#c2','#c3'].forEach((e,j)=>{$(e).style.opacity=p>[.01,.3,.58][j]?1:0});
+  const z=C[5],n=Math.floor(LINE.length*cl((t-z.a)/(z.b-z.a-.15)));$('#a3').innerHTML=LINE.slice(0,n).replace(/"[^"]*"?/,m=>`<b>${m}</b>`)}
+ const a=C[6].a;
+ if(s>=2&&s<=3){const y=eo((t-a+.12)/.3);$('#tab').style.transform=`translateY(${(1-y)*900}px)`;
+  $$('.j').forEach(e=>e.style.opacity=1-.7*eo((t-a)/.4));
+  const ks=$$('#note .k'),fl=$$('.fly');
+  F.forEach((f,j)=>{const t0=a+.25+f.r*.55+f.c*.1,p=io((t-t0)/.5);ks[j].style.backgroundSize=`${100*eo((t-a-.02-f.r*.12)/.25)}% 78%`;
+   const r=s==2?ks[j].getBoundingClientRect():{left:500,top:700,height:50},tx=70+X[f.c]+32,ty=1000+H+R*f.r+(R-58)/2,x=L(r.left,tx,p),yy=L(r.top+r.height/2-29,ty,p)-Math.sin(Math.PI*p)*50;
+   fl[j].style.opacity=t>=t0?1:0;fl[j].style.background=s==2&&p<1?'#FFC93C':'none';fl[j].style.borderRadius='8px';fl[j].style.transform=`translate(${s==3?tx:x}px,${s==3?ty:yy}px) scale(${L(.78,1,s==3?1:p)})`;
+   });
+  const n0=a+.25+.55+.35,b=bk((t-n0)/.3),pu=t>C[7].a?.07*Math.max(0,Math.sin((t-C[7].a)*7))*(t<C[7].b?1:0):0;$('#ns').style.opacity=t>=n0?1:0;$('#ns').style.transform=`scale(${.6+.4*b+pu})`}
+ else{$$('.j').forEach(e=>e.style.opacity=1);$$('#note .k').forEach(e=>e.style.backgroundSize='0% 78%')}
+ if(s==3){const b=bk((t-C[8].a+.1)/.35);$('#q').style.transform=`scale(${.8+.2*b})`}
+ if(s==4){const b=bk((t-C[9].a+.12)/.35);$('#end .p').style.transform=`scale(${.88+.12*b})`;$('#end .n').style.opacity=eo((t-C[9].a-.7)/.3)}
+}
+render(0)</script>
