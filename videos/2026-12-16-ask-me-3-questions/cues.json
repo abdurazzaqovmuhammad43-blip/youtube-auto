@@ -1,0 +1,59 @@
+{
+"dur": 24.653416666666665,
+"cues": [
+{
+"s": 0,
+"x": "Your AI gives vague answers because it's guessing.",
+"a": 0.15,
+"b": 2.834
+},
+{
+"s": 1,
+"x": "Ask for an email to your boss, and you get this.",
+"a": 3.084,
+"b": 5.748
+},
+{
+"s": 1,
+"x": "Polite, empty, useless.",
+"a": 5.928,
+"b": 7.396
+},
+{
+"s": 2,
+"x": "So add one line.",
+"a": 7.746,
+"b": 8.91
+},
+{
+"s": 2,
+"x": "Before you answer, ask me three questions.",
+"a": 9.11,
+"b": 11.479
+},
+{
+"s": 3,
+"x": "Now it stops guessing, and asks what you need, by when, and in what tone.",
+"a": 11.929,
+"b": 15.951
+},
+{
+"s": 4,
+"x": "You reply in ten seconds.",
+"a": 16.301,
+"b": 17.902
+},
+{
+"s": 4,
+"x": "And this time, the email says something.",
+"a": 18.152,
+"b": 20.098
+},
+{
+"s": 5,
+"x": "Save that line, and add it to your next big request.",
+"a": 20.598,
+"b": 23.753
+}
+]
+}
