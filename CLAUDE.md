@@ -6,6 +6,7 @@ One video = one tool-agnostic AI trick the viewer can use today. The owner speak
 ## Rules that never bend
 - Upload as **private** only. Never set a video public or scheduled: the owner reviews and publishes it himself.
 - One video per date. If today's folder in `videos/` has a `video.json` with a `youtube_id`, stop and say so.
+- Windsor.ai's trial plan allows 1 YouTube upload a day (resets at midnight Pacific, 13:00 in Tashkent in winter). If it answers that the limit is reached, nothing was uploaded: send the owner the file, keep `youtube_id: null`, and say so.
 - Call the upload once. If it errors or times out, do not call it again: the video may already be there. Record `"youtube_id": "unknown"` and report it.
 - No real brands' logos, characters, music, real people or copied footage. No health, legal, money or political advice.
 - Never invent statistics, quotes or product features. If a claim depends on how a named product works now, check it on the web or leave it out.
