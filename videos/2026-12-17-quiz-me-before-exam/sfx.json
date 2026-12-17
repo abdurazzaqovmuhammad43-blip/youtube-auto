@@ -1,0 +1,2 @@
+[{"type":"thud","cue":1,"at":0},{"type":"pop","cue":3,"f":400},{"type":"pop","cue":4,"f":470},{"type":"pop","cue":5,"f":540},{"type":"pop","cue":6,"f":620},
+{"type":"typing","cue":7,"n":9},{"type":"thud","cue":8,"at":0.3},{"type":"pop","cue":9,"at":0.55,"f":700},{"type":"pop","cue":10,"at":0.3,"f":440},{"type":"pop","cue":11,"f":380}]

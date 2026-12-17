@@ -1,0 +1,13 @@
+{"voice":"am_michael","speed":1.08,"lines":[
+{"s":0,"x":"Rereading notes hides what you don't know.","gap":0.3},
+{"s":1,"x":"Then the exam asks, and you go blank.","gap":0.4},
+{"s":2,"x":"So paste your notes into AI, and write:","gap":0.2},
+{"s":2,"x":"","say":"Quiz me on these notes.","gap":0.15},
+{"s":2,"x":"","say":"One question at a time.","gap":0.15},
+{"s":2,"x":"","say":"Wait for my answer.","gap":0.15},
+{"s":2,"x":"","say":"Then explain what I missed.","gap":0.4},
+{"s":3,"x":"Now you have to remember, not just recognize.","gap":0.7},
+{"s":3,"x":"Get one wrong? It explains it right there.","gap":0.9},
+{"s":4,"x":"Get one right? Next question.","gap":0.5},
+{"s":5,"x":"Now you know which line to study tonight.","gap":0.6},
+{"s":6,"x":"Save this prompt for your next exam.","gap":1.2}]}
