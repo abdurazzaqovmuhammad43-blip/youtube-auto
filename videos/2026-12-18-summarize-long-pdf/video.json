@@ -1,0 +1,9 @@
+{
+  "title": "Make AI summarize a long PDF for your decision",
+  "description": "Attach the PDF in your AI chat and add this prompt:\n\nI am [your role]. I must decide [your decision]. Summarize only what affects that decision. Give page numbers.\n\nAI can misread a document or miss something, so open the pages it names and check before you decide.\n\nThe proposal in this video is a made-up example.\n\nVoiceover is AI-generated.\n\n#AI #Productivity #Shorts",
+  "tags": ["AI tools", "summarize PDF", "AI prompt", "productivity", "AI for work"],
+  "category_id": "28",
+  "made_for_kids": false,
+  "language": "en",
+  "youtube_id": null
+}

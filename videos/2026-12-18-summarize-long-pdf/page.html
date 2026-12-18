@@ -1,0 +1,67 @@
+<!doctype html><meta charset=utf8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFC93C;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#cap{position:absolute;left:70px;top:215px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px;z-index:9}
+#cap span{display:inline-block;margin-right:.24em}
+.pg{position:absolute;width:94px;height:126px;background:#FFFDF6;border-radius:6px;font-size:32px;font-weight:800;padding:7px 0 0 11px}
+.pg i{position:absolute;left:11px;height:6px;background:#18182938;border-radius:3px}
+#slip{position:absolute;left:70px;top:640px;width:890px;background:#FFFDF6;border-radius:10px;padding:56px 60px 64px;transform-origin:50% 50%}
+#slip h3,#zoom h3{font-size:46px;font-weight:800;border-bottom:5px solid #181829;padding-bottom:24px;margin-bottom:36px}
+#slip p{font-size:82px;line-height:1.28;font-weight:600;letter-spacing:-1px}
+.m{background:linear-gradient(#FF5C38,#FF5C38) no-repeat 0 55%/0% 12px}
+#pr{position:absolute;left:70px;top:560px;width:890px;height:880px;background:#FFFDF6;border-radius:44px;padding:56px 56px;font-size:74px;line-height:1.3;font-weight:700;letter-spacing:-1.2px}
+#pr span{padding:2px 0;background:linear-gradient(#FFC93C,#FFC93C) no-repeat 0 50%/0% 86%;-webkit-box-decoration-break:slice}
+.row{position:absolute;background:#FFFDF6;overflow:hidden}
+.row b{position:absolute;left:0;top:0;bottom:0;background:#FF5C38;display:flex;align-items:center;justify-content:center;font-weight:800;letter-spacing:-1px;white-space:nowrap}
+.row p{position:absolute;left:260px;top:0;width:600px;height:260px;display:flex;align-items:center;font-size:66px;line-height:1.14;font-weight:700;letter-spacing:-1.2px}
+#zoom{position:absolute;left:70px;top:560px;width:890px;height:890px;background:#FFFDF6;border-radius:10px;padding:54px 60px;transform-origin:50% 50%}
+#zoom h3{display:flex;justify-content:space-between}
+#zoom p{font-size:60px;line-height:1.36;font-weight:500;letter-spacing:-.6px}
+#zoom .y{font-weight:700;background:linear-gradient(#FFC93C,#FFC93C) no-repeat 0 50%/0% 88%}
+#ck{position:absolute;left:60px;bottom:54px;display:flex;align-items:center;gap:26px;font-size:54px;font-weight:800;transform-origin:0 50%}
+#ck svg{width:130px;height:130px;background:#FFC93C;border-radius:50%}
+#end .p{position:absolute;left:70px;top:560px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:60px 58px;font-size:74px;line-height:1.26;font-weight:700;letter-spacing:-1px}#end b{color:#FFC93C}
+#end .n{position:absolute;left:70px;top:1300px;display:flex;align-items:center;gap:26px;font-size:72px;font-weight:800;letter-spacing:-1px}
+</style><div id=cap></div><div id=grid></div>
+<div id=slip><h3>AI summary</h3><p>This proposal describes <span class=m>a modern</span> <span class=m>solution</span> with <span class=m>many benefits</span> for <span class=m>teams of all sizes.</span></p></div>
+<div id=pr><span>I run a 6-person support team.</span> <span>I must decide if we switch to this help desk tool.</span> <span>Summarize only what affects that decision.</span> <span>Give page numbers.</span></div>
+<div id=rows></div>
+<div id=zoom><h3><span>Support plans</span><span>31</span></h3><p>Email and chat support are included for every team. <span class=y>Phone support is a paid add-on.</span> Requests are answered in the order they arrive.</p><div id=ck><svg viewBox="0 0 100 100"><path d="M28 52 L44 68 L74 34" fill=none stroke=#181829 stroke-width=12 stroke-linecap=round stroke-linejoin=round /></svg>Matches the summary</div></div>
+<div id=end><div class=p>I am <b>[your role].</b> I must decide <b>[your decision].</b> Summarize only what affects that decision. Give page numbers.</div><div class=n><canvas id=lg width=150 height=150></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},L=(a,b,k)=>a+(b-a)*k;
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.3;x.translate(20,10);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const gx=n=>70+(n%8)*113.7,gy=n=>580+Math.floor(n/8)*147;
+$('#grid').innerHTML=[...Array(48)].map((_,n)=>`<div class=pg style="left:${gx(n)}px;top:${gy(n)}px">${n+1}${[0,1,2,3].map(k=>`<i style="top:${54+k*16}px;width:${[70,62,72,40][(k+n)%4]}px"></i>`).join('')}</div>`).join('');
+const F=[[12,'Moving old tickets takes 3 weeks'],[31,'Phone support costs extra'],[44,'Canceling takes 90 days’ notice']];
+$('#rows').innerHTML=F.map(f=>`<div class=row><b>${f[0]}</b><p>${f[1]}</p></div>`).join('');
+let last=-1;
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const c=C[i],s=c.s,w=c.x.split(' ');
+ if(i!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=i}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=i==0?1:.22+.78*cl((t-ts)/.08)});
+ const dark=s==1;document.body.style.background=dark?'#181829':'#FFC93C';$('#cap').style.color=dark?'#FFFDF6':'#181829';
+ const sh=(q,v)=>$(q).style.display=v?'':'none';
+ sh('#grid',s==0||s==3);sh('#slip',s<=1);sh('#pr',s==2);sh('#rows',s==3);sh('#zoom',s==4);sh('#end',s==5);
+ const pg=$$('.pg');
+ if(s==0){ // 48 pages get squeezed into one slip
+  const t0=C[0].a+(C[0].b-C[0].a)*.45;
+  pg.forEach((e,n)=>{const p=io((t-t0-(n%8+Math.floor(n/8))*.016)/.5);e.style.transform=`translate(${(468-gx(n))*p}px,${(900-gy(n))*p}px) scale(${1-.4*p}) rotate(${p*(n%5-2)*9}deg)`;e.style.opacity=p<1?1:0});
+  const q=bk((t-t0-.5)/.35);$('#slip').style.opacity=t>t0+.5?1:0;$('#slip').style.transform=`scale(${.4+.6*q}) rotate(-1.2deg)`}
+ if(s==1){$('#slip').style.opacity=1;$('#slip').style.transform='rotate(-1.2deg)';}
+ $$('.m').forEach((e,j)=>e.style.backgroundSize=`${s==1?100*io((t-C[1].a-.15-[0,.22,.5,.95][j])/.35):0}% 12px`);
+ if(s==2){const y=bk((t-C[2].a+.12)/.4);$('#pr').style.transform=`translateY(${(1-y)*900}px)`;
+  const T=[C[3].a,C[4].a,C[5].a,C[5].a+(C[5].b-C[5].a)*.62];
+  $$('#pr span').forEach((e,j)=>{const on=t>=T[j]-.05,end=T[j+1]||C[5].b+9;e.style.opacity=on?1:.16;e.style.backgroundSize=`${100*io((t-T[j]+.05)/.45)*(1-eo((t-end+.05)/.3))}% 86%`;})}
+ if(s==3){const a=C[6],z=C[7].a,t1=a.a+(a.b-a.a)*.3;
+  pg.forEach((e,n)=>{const g=bk((t-a.a+.12-(n%8)*.015)/.3);e.style.transform=`scale(${.7+.3*g})`;e.style.opacity=L(L(1,.3,eo((t-t1)/.3)),0,eo((t-z+.1)/.35))});
+  $$('.row').forEach((e,j)=>{const n=F[j][0]-1,u=(t-t1-j*.16)/.3,q=bk(u),m=io((t-z+.1-j*.18)/.5),pop=q*.28*(1-m),o=e.style;
+   o.display=u>0?'':'none';const W=94*(1+pop),H=126*(1+pop);
+   o.left=L(gx(n)-(W-94)/2,70,m)+'px';o.top=L(gy(n)-(H-126)/2,590+j*286,m)+'px';o.width=L(W,890,m)+'px';o.height=L(H,260,m)+'px';o.borderRadius=L(6,28,m)+'px';
+   const b=e.children[0];b.style.width=L(W,220,m)+'px';b.style.fontSize=L(58,72,m)+'px';b.textContent=(m>.5?'p. ':'')+F[j][0];
+   e.children[1].style.opacity=eo((m-.75)/.25)})}
+ if(s==4){const a=C[8],p=bk((t-a.a+.12)/.4);$('#zoom').style.transform=`scale(${.55+.45*p}) rotate(${(1-p)*-6}deg)`;
+  $('#zoom .y').style.backgroundSize=`${100*io((t-a.a-(a.b-a.a)*.45)/.6)}% 88%`;const q=(t-a.a-(a.b-a.a)*.85)/.3;$('#ck').style.opacity=q>0?1:0;$('#ck').style.transform=`scale(${.7+.3*bk(q)})`}
+ if(s==5){const a=C[9].a,b=bk((t-a+.12)/.35);$('#end .p').style.transform=`scale(${.9+.1*b})`;$('#end .n').style.opacity=eo((t-a-.6)/.3)}
+}
+render(0)</script>

@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.08,"lines":[
+{"s":0,"x":"48 pages. One useless summary.","say":"Forty-eight pages. One useless summary.","gap":0.35},
+{"s":1,"x":"Many benefits? That helps nobody decide.","gap":0.4},
+{"s":2,"x":"AI doesn't know what you need. So tell it.","gap":0.3},
+{"s":2,"x":"Say who you are.","gap":0.45},
+{"s":2,"x":"Say what you must decide.","gap":0.5},
+{"s":2,"x":"Then ask for only what affects that, with page numbers.","gap":0.45},
+{"s":3,"x":"Now it's three pages, not 48.","say":"Now it's three pages, not forty-eight.","gap":0.4},
+{"s":3,"x":"Three facts that could change your answer.","gap":1.3},
+{"s":4,"x":"AI can misread, so open those pages and check.","gap":0.8},
+{"s":5,"x":"Save this prompt for your next long PDF.","say":"Save this prompt for your next long P D F.","gap":1.4}]}
