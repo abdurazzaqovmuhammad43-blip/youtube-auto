@@ -31,3 +31,8 @@ One video = one tool-agnostic AI trick the viewer can use today. The owner speak
 - Brand: yellow #FFC93C, ink #181829, orange #FF5C38, cream #FFFDF6, Inter Display. Keep text inside x 70-960, y 200-1480 (YouTube's buttons cover the rest).
 - Do **not** reuse the first video's chat layout each day. YouTube does not pay for mass-produced templates, so give each topic the visual idea that explains it (a document being marked up, a table filling in, a split screen, a timeline, a checklist). Colours and type stay; staging changes.
 - Titles under 60 characters that say the benefit plainly and promise only what the video shows.
+
+## Running test: puzzle openings
+The 2026-12-19 Short opened with a puzzle ("One of these AI facts is wrong. Can you tell which?") and had 120 views in about 2 hours, against 3-64 for the four before it. One video proves nothing, so the owner asked to test it.
+- The next 3 new Shorts after 2026-12-19 open with a question or puzzle the viewer can try to solve in the first 3 seconds, answered later in the same video. The puzzle must come from the topic, and each one looks different (spot the mistake, which of two, what is missing).
+- Add `"hook": "puzzle"` to their `video.json`. Once 3 such files exist, stop forcing it and tell the owner the test is ready to compare.
