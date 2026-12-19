@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.08,"lines":[
+{"s":0,"x":"One of these AI facts is wrong.","say":"One of these A I facts is wrong.","gap":0.2},
+{"s":0,"x":"Can you tell which?","gap":0.6},
+{"s":1,"x":"They all sound equally sure.","gap":0.4},
+{"s":2,"x":"So add this to your question:","gap":0.2},
+{"s":2,"x":"","say":"Mark each claim: sure, or not sure.","gap":0.2},
+{"s":2,"x":"","say":"Then tell me what to verify, and where.","gap":0.45},
+{"s":3,"x":"Now the shaky one can stand out.","gap":0.7},
+{"s":4,"x":"Open a real source, and check it.","gap":0.3},
+{"s":4,"x":"Not twenty years. Three to five.","gap":0.6},
+{"s":5,"x":"But AI can be sure and still wrong, so check anything you’ll use.","say":"But A I can be sure, and still wrong, so check anything you'll use.","gap":0.6},
+{"s":6,"x":"Save this prompt for your next question.","gap":1.4}]}

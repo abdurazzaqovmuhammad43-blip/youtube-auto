@@ -1,0 +1,76 @@
+<!doctype html><meta charset=utf8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFC93C;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#cap{position:absolute;left:70px;top:215px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px;z-index:9}
+#cap span{display:inline-block;margin-right:.24em}
+#oc,#ln{position:absolute;left:0;top:0}
+#lbs h2{position:absolute;left:72px;top:444px;font-size:56px;font-weight:700;letter-spacing:-1.2px;white-space:nowrap}.lb{position:absolute;background:#FFFDF6;border-radius:22px;overflow:hidden;white-space:nowrap;box-shadow:0 0 0 6px #181829}
+.lb p{font-size:68px;font-weight:800;letter-spacing:-1.6px;padding:22px 34px 24px}
+.lb div{font-size:50px;font-weight:800;overflow:hidden;height:0}.lb div span{display:block;padding:8px 34px 0}
+.ok div{background:#181829;color:#FFC93C}.no div{background:#FF5C38;color:#181829}
+.st{position:absolute;left:70px;width:890px;background:#FFFDF6;border-radius:26px;padding:48px 52px 54px;font-size:84px;line-height:1.36;font-weight:800;letter-spacing:-2px}
+.st u{text-decoration:none;padding:0 14px;border-radius:12px;display:inline-block;line-height:1.2}
+.st .a{background:#181829;color:#FFC93C}.st .b{background:#FF5C38}.st .c{background:#FFC93C}
+#src{position:absolute;left:70px;top:560px;width:890px;height:620px;background:#FFFDF6;border-radius:10px;padding:50px 56px}
+#src h3{font-size:60px;font-weight:800;letter-spacing:-1.2px;border-bottom:5px solid #181829;padding-bottom:26px}
+#src .r{display:flex;justify-content:space-between;font-size:54px;font-weight:600;padding:30px 0;border-bottom:3px solid #18182922}
+#src .l{font-size:54px;font-weight:600;padding-top:32px}
+#src b{display:inline-block;font-size:118px;letter-spacing:-4px;font-weight:800;line-height:1.1;margin-top:8px;padding:0 18px 6px;margin-left:-18px;background:linear-gradient(#FFC93C,#FFC93C) no-repeat 0 50%/0% 100%}
+#old{position:absolute;left:70px;top:1235px;width:890px;background:#181829;color:#FFFDF6;border-radius:10px;padding:34px 56px 40px}
+#old small{display:block;font-size:48px;font-weight:700;color:#FFC93C;margin-bottom:6px}#old p{font-size:76px;font-weight:800;letter-spacing:-2px;position:relative;display:inline-block}
+#old i{position:absolute;left:-10px;top:52%;height:13px;background:#FF5C38;border-radius:7px}
+.ck{position:absolute;left:70px;width:890px;height:200px;background:#FFFDF6;border-radius:26px;display:flex;align-items:center;gap:40px;padding:0 44px;font-size:72px;font-weight:800;letter-spacing:-1.8px}
+.ck em{margin-left:auto;font-style:normal;font-size:48px;letter-spacing:-.8px;background:#181829;color:#FFC93C;border-radius:14px;padding:12px 24px 14px}.ck svg{width:112px;height:112px;flex:none}
+#end .p{position:absolute;left:70px;top:560px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:60px 58px;font-size:80px;line-height:1.26;font-weight:700;letter-spacing:-1.4px}#end b{color:#FFC93C}
+#end .n{position:absolute;left:70px;top:1300px;display:flex;align-items:center;gap:26px;font-size:72px;font-weight:800;letter-spacing:-1px}
+</style><div id=cap></div>
+<canvas id=oc width=1080 height=1920></canvas>
+<div id=lbs><h2>Giant Pacific octopus</h2><div class="lb ok" style="left:76px;top:545px"><p>3 hearts</p><div><span>Sure</span></div></div>
+<div class="lb ok" style="right:126px;top:545px"><p>Blue blood</p><div><span>Sure</span></div></div>
+<div class="lb no" style="left:76px;top:1262px;width:878px"><p>Lives about 20 years</p><div><span>Not sure. Verify: aquarium site</span></div></div></div>
+<div id=pr><div class=st style="top:560px"><div>Mark each claim <u class=a>sure</u> or <u class=b>not sure.</u></div></div><div class=st style="top:930px"><div>Then tell me <u class=c>what to verify,</u> and <u class=c>where.</u></div></div></div>
+<div id=sc><div id=src><h3>Giant Pacific octopus</h3><div class=r><span>Color</span><span>Reddish brown</span></div><div class=l>Life span in the wild</div><b>3 to 5 years</b></div>
+<div id=old><small>What AI said</small><p>Lives about 20 years<i></i></p></div></div>
+<div id=cks></div>
+<div id=end><div class=p>Mark each claim <b>sure</b> or <b>not sure.</b> Then tell me <b>what to verify,</b> and <b>where.</b></div><div class=n><canvas id=lg width=150 height=150></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.3;x.translate(20,10);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+$('#cks').innerHTML=['3 hearts','Blue blood','Lives 3 to 5 years'].map((x,j)=>`<div class=ck style="top:${690+j*235}px"><svg viewBox="0 0 100 100"><rect x=5 y=5 width=90 height=90 rx=20 fill=none stroke=#181829 stroke-width=9 /><path d="M26 52 L44 70 L76 32" fill=none stroke=#FF5C38 stroke-width=15 stroke-linecap=round stroke-linejoin=round stroke-dasharray=80 /></svg>${x}${j<2?"<em>AI: sure</em>":""}</div>`).join('');
+const X=$('#oc').getContext('2d');
+function octo(t,hl,look){ // eight swaying arms, a mantle and three beating hearts
+ X.clearRect(0,0,1080,1920);X.save();X.translate(515,55);
+ const arm=(i,front)=>{const k=i-3.5,sg=Math.sign(k),m=Math.abs(k)/3.5;let x=k*36,y=1000-m*14,h=Math.PI/2-sg*(.15+m*1.0);const pts=[];
+  for(let n=0;n<64;n++){const u=n/63;pts.push([x,y,36*(1-u)+7]);h+=sg*(.012+.075*u*u)*(i%2?1:-1)*(m>.8?-1:1)+.011*Math.sin(t*2.1+i*1.3-u*5);x+=Math.cos(h)*(4.2+m*1.8);y+=Math.sin(h)*3.6}
+  X.fillStyle=front?'#FF5C38':'#D9431F';pts.forEach(p=>{X.beginPath();X.arc(p[0],p[1],p[2],0,7);X.fill()});
+  if(front){X.fillStyle='#FFB39F';for(let n=10;n<58;n+=6){const p=pts[n];X.beginPath();X.arc(p[0],p[1],p[2]*.3,0,7);X.fill()}}};
+ [1,3,4,6].forEach(i=>arm(i,0));[0,2,5,7].forEach(i=>arm(i,1));
+ const br=1+.012*Math.sin(t*2.6);X.fillStyle='#FF5C38';
+ X.beginPath();X.ellipse(0,845,168*br,150,0,0,7);X.fill();X.beginPath();X.ellipse(0,965,150,78,0,0,7);X.fill();
+ // hearts
+ [[-74,832],[0,800],[74,832]].forEach(([a,b],j)=>{const s=(j==1?1.15:.85)*(1+.13*Math.pow(Math.max(0,Math.sin(t*6-j*.5)),4));X.save();X.translate(a,b);X.scale(s,s);X.fillStyle='#FFFDF6';X.beginPath();X.moveTo(0,30);X.bezierCurveTo(-46,-4,-24,-36,0,-14);X.bezierCurveTo(24,-36,46,-4,0,30);X.fill();X.restore()});
+ const bl=(t%3.1)>3?.12:1;[-64,64].forEach(a=>{if(bl<1){X.fillStyle='#181829';X.fillRect(a-34,936,68,9);return}X.fillStyle='#FFFDF6';X.beginPath();X.ellipse(a,940,37,37*bl,0,0,7);X.fill();X.fillStyle='#181829';X.beginPath();X.ellipse(a+look[0]*13,940+look[1]*13,19,22*bl,0,0,7);X.fill()});
+ X.restore()}
+let last=-1;
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ const dark=s==1;document.body.style.background=dark?'#181829':'#FFC93C';$('#cap').style.color=dark?'#FFFDF6':'#181829';
+ const sh=(q,v)=>$(q).style.display=v?'':'none',O=s==0||s==1||s==3;
+ sh('#oc',O);$('#lbs h2').style.color=dark?'#FFC93C':'#181829';sh('#lbs',O);sh('#pr',s==2);sh('#sc',s==4);sh('#cks',s==5);sh('#end',s==6);
+ if(O){const L=$$('.lb'),a=C[6].a,T=[a,a+.22,a+(C[6].b-a)*.4];
+  // eyes go label to label while the viewer guesses, then settle on the shaky one
+  const tg=s==3&&t>T[2]?[0,1]:s==1?[0,0]:[[-.8,-.7],[.8,-.7],[0,1]][Math.floor(t/.55)%3];octo(t,0,tg);
+  L.forEach((e,j)=>{const v=s==3?bk((t-T[j])/.32):0;e.lastElementChild.style.height=Math.max(0,v)*(80)+'px';
+   const q=s==1?1+.05*Math.sin(Math.PI*cl((t-C[2].a-.15-j*.22)/.4)):s==0?1+.045*Math.sin(Math.PI*cl((t-C[1].a-.1-j*.35)/.35)):j==2?1+.03*Math.sin(Math.PI*cl((t-T[2])/.35)):1;
+   e.style.transform=`scale(${j==2?1+(q-1)*.4:q}) rotate(${[-2,1.5,0][j]}deg)`;
+   e.style.boxShadow=`0 0 0 6px ${dark?'#FFC93C':'#181829'}`})}
+ if(s==2)$$('.st').forEach((e,j)=>{const q=(t-C[3].a+.12-j*.15)/.4;e.style.transform=`translateY(${(1-bk(q))*1100}px) rotate(${[-1.2,1][j]}deg)`;e.firstElementChild.style.opacity=.16+.84*eo((t-C[4+j].a+.06)/.25)});
+ if(s==4){const a=C[7].a,z=C[8];$('#src').style.transform=`translateY(${(1-bk((t-a+.12)/.4))*900}px)`;$('#src b').style.backgroundSize=`${100*io((t-a-(C[7].b-a)*.6)/.5)}% 100%`;
+  $('#old').style.transform=`translateX(${(1-bk((t-a-.25)/.4))*1000}px)`;$('#old i').style.width=`calc(${io((t-z.a)/.35)} * (100% + 20px))`;
+  const p=(t-z.a-(z.b-z.a)*.55)/.4;$('#src b').style.transform=`scale(${1+.07*Math.sin(Math.PI*cl(p))})`}
+ if(s==5){const a=C[9],d=a.b-a.a;$$('.ck').forEach((e,j)=>{e.style.transform=`translateX(${(1-bk((t-a.a+.12-j*.08)/.4))*1000}px)`;e.querySelector('path').style.strokeDashoffset=80*(1-eo((t-a.a-d*(.6+.15*j))/.25));e.querySelector('path').style.opacity=t>a.a+d*(.6+.15*j)?1:0})}
+ if(s==6){const a=C[10].a;$('#end .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;$('#end .n').style.opacity=eo((t-a-.6)/.3)}
+}
+render(0)</script>
