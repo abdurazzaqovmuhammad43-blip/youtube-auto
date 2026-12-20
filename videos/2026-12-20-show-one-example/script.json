@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.08,"lines":[
+{"s":0,"x":"Which sign did AI write?","say":"Which sign did Eh eye write?","gap":0.25},
+{"s":0,"x":"A, or B?","say":"Eh, or B?","gap":1.0},
+{"s":1,"x":"Trick question. It wrote both.","gap":0.6},
+{"s":2,"x":"A got a description: short, warm, funny.","say":"Sign Eh got a description: short, warm, funny.","gap":0.35},
+{"s":2,"x":"Those words could mean anything.","gap":0.5},
+{"s":3,"x":"B got one example instead.","say":"Sign B got one example instead.","gap":1.1},
+{"s":4,"x":"Same rhythm. New words.","gap":1.1},
+{"s":5,"x":"So paste one you like, and write:","gap":0.2},
+{"s":5,"x":"","say":"Match the style of this example.","gap":0.15},
+{"s":5,"x":"","say":"Don't copy the words.","gap":0.5},
+{"s":6,"x":"Save this for your next caption.","gap":1.4}]}
