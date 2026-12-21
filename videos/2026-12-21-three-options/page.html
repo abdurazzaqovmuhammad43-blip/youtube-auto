@@ -1,0 +1,69 @@
+<!doctype html><meta charset=utf8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFC93C;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#cap{position:absolute;left:70px;top:215px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px;z-index:9}
+#cap span{display:inline-block;margin-right:.24em}
+.sc{position:absolute;inset:0}
+#pr{position:absolute;left:70px;top:560px;width:890px;background:#FFFDF6;border-radius:28px;padding:40px 50px 46px;box-shadow:0 14px 0 #181829;font-size:64px;line-height:1.22;font-weight:700;letter-spacing:-1.5px}
+#pr small{display:block;font-size:44px;font-weight:800;letter-spacing:-.6px;color:#C93A1A;margin-bottom:12px}
+#bl{margin-top:28px;height:170px;border:7px dashed #181829;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:120px;font-weight:800;position:relative;overflow:hidden}
+#bl b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+#bl i{font-style:normal;position:absolute;left:28px;right:28px;top:14px;font-size:60px;line-height:1.18;font-weight:800;letter-spacing:-1.6px;text-align:left}
+#bl i em{font-style:normal;background:#FFC93C;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 8px}
+.card{position:absolute;left:70px;width:890px;background:#181829;color:#FFFDF6;border-radius:26px;padding:32px 46px 40px;font-size:62px;line-height:1.12;font-weight:800;letter-spacing:-1.8px}
+.tag{display:inline-block;background:#FFC93C;color:#181829;border-radius:14px;padding:6px 22px 10px;font-size:42px;letter-spacing:-.4px;margin-bottom:16px}
+#one{top:1170px;font-size:72px}#one .tag{background:#FFFDF6}
+#st{position:absolute;left:715px;top:1200px;width:220px;height:220px;border-radius:50%;border:12px solid #FF5C38;color:#FF5C38;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:74px;font-weight:800;line-height:.95;letter-spacing:-2px;background:#FFFDF6}
+#st small{font-size:34px;letter-spacing:0}
+.gh{position:absolute;left:70px;width:890px;height:56px;border:7px dashed #181829;border-radius:18px}
+#s3 .card{height:290px}
+.card .hl{border-radius:10px;padding:0 8px;margin:0 -8px}
+#fin{background:#FFC93C;color:#181829;box-shadow:0 0 0 8px #181829}#fin .tag{background:#181829;color:#FFC93C}
+.ar{position:absolute;width:110px;height:110px}
+#s5 .p{position:absolute;left:70px;top:560px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:58px 58px 64px;font-size:76px;line-height:1.24;font-weight:700;letter-spacing:-1.5px}#s5 b{color:#FFC93C}
+#s5 .p div+div{margin-top:34px}#s5 .n{position:absolute;left:70px;top:1300px;display:flex;align-items:center;gap:26px;font-size:72px;font-weight:800;letter-spacing:-1px}
+</style><div id=cap></div>
+<div class=sc id=s0><div id=pr><small>Your prompt</small>Write a subject line for my email asking the team to fill in a survey.<div id=bl><b>?</b><i></i></div></div>
+<div class=card id=one><div class=tag>AI’s answer</div><div>Quick Survey<br>Request</div></div><div id=st>1<small>of 1</small></div>
+<div class=gh style="top:1220px"></div><div class=gh style="top:1300px"></div><div class=gh style="top:1380px"></div></div>
+<div class=sc id=s3>
+<div class=card id=cA style="top:560px"><div class=tag>Benefit</div><div>5 questions, 2 minutes, better Fridays</div></div>
+<div class=card id=cB style="top:865px"><div class=tag>Curiosity</div><div>Your vote picks Friday’s lunch</div></div>
+<div class=card id=cC style="top:1170px"><div class=tag>Deadline</div><div>Survey closes <span class=hl>Thursday at 5</span></div></div>
+<div class=card id=fin style="top:1175px"><div class=tag>Final</div><div>Your vote picks Friday’s lunch. Closes Thursday.</div></div>
+</div>
+<div class=sc id=s5><div class=p><div>Give me <b>3 very different options</b> for [your task].</div><div>I’ll pick one, then we write the final.</div></div><div class=n><canvas id=lg width=150 height=150></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},bump=x=>Math.sin(Math.PI*cl(x));
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.3;x.translate(20,10);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const L='Give me 3 very different options.';let last=-1;
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ document.body.style.background=s==3||s==4?'#FFFDF6':'#FFC93C';
+ const sh=(q,v)=>$(q).style.display=v?'':'none';sh('#s0',s<3);sh('#s3',s==3||s==4);sh('#s5',s==5);
+ if(s<3){
+  // the empty slot pulses while the viewer guesses
+  const g=t<C[2].a?t:0,q=$('#bl b');q.style.transform=`scale(${1+.08*Math.sin(t*6)}) rotate(${6*Math.sin(t*3)}deg)`;
+  $('#bl').style.background=s==0&&t>C[1].a?`rgba(255,92,56,${.18+.12*Math.sin(t*6)})`:'transparent';
+  $('#pr').style.transform=`rotate(${-.6+.4*Math.sin(t*1.3)}deg)`;
+  const a=C[2],o=$('#one');o.style.display=s==1?'':'none';o.style.transform=`translateY(${(1-bk((t-a.a-.15)/.4))*900}px) rotate(${.8*Math.sin(t*1.7)}deg)`;
+  const st=$('#st'),v=(t-C[3].a-(C[3].b-C[3].a)*.55)/.18;st.style.display=s==1?'':'none';st.style.opacity=v>0?1:0;st.style.transform=`rotate(-14deg) scale(${1+1.3*(1-eo(v))})`;
+  const f=C[5],k=cl((t-f.a)/((f.b-f.a)*.92));q.style.display=s==2&&k>0?'none':'';
+  const n=Math.round(L.length*k);$('#bl i').innerHTML=s==2&&k>0?`<em>${L.slice(0,n)}</em>`+(k<1&&Math.floor(t*4)%2?'|':''):'';
+  $('#bl').style.borderStyle=s==2&&k>0?'solid':'dashed';$('#bl').style.transform=`scale(${1+.05*bump((t-f.b)/.35)})`;
+  $$('.gh').forEach((e,j)=>{const z=(t-f.b+.1-j*.12)/.35;e.style.display=s==2?'':'none';e.style.transform=`translateX(${(1-bk(z))*1100}px)`})}
+ if(s==3||s==4){
+  const a=C[6],l=a.b-a.a,b=C[7],bl=b.b-b.a,p=C[8],f=C[9];
+  ['#cA','#cB','#cC'].forEach((q,j)=>{const e=$(q),v=(t-a.a+.1-l*.22*j)/.4,pp=(t-b.a-bl*[.05,.38,.72][j])/.3;let x=(1-bk(v))*1150,y=0,r=[-1.4,1.2,-1][j],sc=1+.05*bump(pp),op=1;
+   if(s==4){const m=eo((t-p.a)/.45);if(j==0){x-=m*1150}else{y=-305*m}if(j==1){$(q).style.boxShadow=`0 0 0 ${10*m}px #FFC93C`}
+    if(j==2){const z=eo((t-f.a)/.4);op=1-.6*z}}
+   else e.style.boxShadow='none';
+   e.style.opacity=op;e.style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(${sc})`;e.querySelector('.tag').style.transform=`scale(${1+.25*bump(pp)})`});
+  const h=$('#cC .hl'),hv=eo((t-p.a-(p.b-p.a)*.6)/.25);h.style.background=s==4&&hv>0?`rgba(255,92,56,${hv})`:'transparent';h.style.color=s==4&&hv>.5?'#181829':'';
+  const fv=(t-f.a-.1)/.45;$('#fin').style.display=s==4&&t>f.a-.2?'':'none';$('#fin').style.transform=`translateY(${(1-bk(fv))*700}px) rotate(.8deg)`;
+ }
+ if(s==5){const a=C[10].a;$('#s5 .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;$('#s5 .n').style.opacity=eo((t-a-.5)/.3)}
+}
+render(0)</script>

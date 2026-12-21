@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.08,"lines":[
+{"s": 0, "x": "What's missing from this prompt?", "gap": 0.25},
+{"s": 0, "x": "Guess first.", "gap": 1.2},
+{"s": 1, "x": "Without it, AI gives you one safe answer.", "say": "Without it, A I gives you one safe answer.", "gap": 0.3},
+{"s": 1, "x": "And you take it. It's the only one.", "gap": 0.6},
+{"s": 2, "x": "The missing line:", "gap": 0.15},
+{"s": 2, "x": "Give me 3 very different options.", "say": "Give me three very different options.", "gap": 0.6},
+{"s": 3, "x": "Now you get three angles to compare.", "gap": 0.3},
+{"s": 3, "x": "Benefit. Curiosity. Deadline.", "say": "One sells the benefit. One sparks curiosity. One sets a deadline.", "gap": 0.8},
+{"s": 4, "x": "Pick the best. Borrow from another.", "gap": 0.3},
+{"s": 4, "x": "Then ask for the final version.", "gap": 0.9},
+{"s": 5, "x": "Save this for your next email.", "gap": 1.5}]}
