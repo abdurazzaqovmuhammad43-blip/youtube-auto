@@ -1,0 +1,15 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+{"s":0,"x":"Would you approve this plan?","gap":0.2},
+{"s":0,"x":"Yes or no?","gap":1.4},
+{"s":1,"x":"Looks fine, right? That's the trap.","gap":0.4},
+{"s":2,"x":"Before you commit, paste it into AI and add:","say":"Before you commit, paste it into A I and add:","gap":0.15},
+{"s":2,"x":"","say":"Argue against my plan.","gap":0.1},
+{"s":2,"x":"","say":"Give me the three biggest reasons it could fail.","gap":0.5},
+{"s":3,"x":"If it breaks Friday night, no one's in until Monday.","gap":0.3},
+{"s":3,"x":"It was never tested on a phone.","gap":0.3},
+{"s":3,"x":"Customers find out after it changes.","gap":0.6},
+{"s":4,"x":"So the answer was: not yet.","gap":0.3},
+{"s":4,"x":"Fix what matters.","gap":0.1},
+{"s":4,"x":"Tuesday. Phone test. Email first.","say":"Tuesday morning. Phone test. Email customers first.","gap":0.4},
+{"s":4,"x":"Now it's a yes.","gap":0.8},
+{"s":5,"x":"Save this for your next big decision.","gap":1.3}]}
