@@ -1,0 +1,14 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+{"s":0,"x":"This message is clear to you.","gap":0.15},
+{"s":0,"x":"Not to someone new.","gap":0.5},
+{"s":1,"x":"Paste your draft into AI and add:","say":"Paste your draft into A I and add:","gap":0.15},
+{"s":1,"x":"","say":"Read this as someone new to the team.","gap":0.1},
+{"s":1,"x":"","say":"What would confuse you? Quote the exact words.","gap":0.4},
+{"s":2,"x":"It finds what you can't see.","gap":0.2},
+{"s":2,"x":"Which deck?","gap":0.1},
+{"s":2,"x":"Who is Ops?","gap":0.1},
+{"s":2,"x":"EOD in whose time zone?","say":"E O D, in whose time zone?","gap":0.1},
+{"s":2,"x":"Which usual channel?","gap":0.4},
+{"s":3,"x":"Answer each one in the message.","gap":0.8},
+{"s":4,"x":"Now nobody has to ask.","gap":2.4},
+{"s":5,"x":"Try it on your next message.","gap":1.3}]}

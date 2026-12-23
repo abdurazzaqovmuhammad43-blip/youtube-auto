@@ -1,0 +1,56 @@
+<!doctype html><meta charset=utf8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFFDF6;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#cap{position:absolute;left:70px;top:215px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px}
+#cap span{display:inline-block;margin-right:.24em}
+.tag{display:inline-block;background:#181829;color:#FFC93C;border-radius:14px;padding:6px 22px 10px;font-size:40px;font-weight:800;letter-spacing:-.4px;margin-bottom:16px}
+#msg{position:absolute;left:70px;top:460px;width:890px;height:450px;background:#FFC93C;border-radius:28px;padding:34px 44px;overflow:hidden}
+#msg p{font-size:62px;line-height:1.24;font-weight:700;letter-spacing:-1.4px}
+#msg em{font-style:normal;border-radius:10px;padding:0 6px;margin:0 -6px;-webkit-box-decoration-break:clone}
+#bar{position:absolute;left:0;width:890px;height:14px;background:#FF5C38}
+.who{position:absolute;top:980px;width:425px;height:380px;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:52px;font-weight:800;letter-spacing:-1px}
+.who b{font-size:180px;line-height:1.1}
+#w1{left:70px;border:8px solid #181829}#w2{left:535px;background:#FF5C38}
+#pb{position:absolute;left:70px;top:970px;width:890px;height:450px;background:#181829;color:#FFFDF6;border-radius:28px;padding:34px 46px}
+#pb .tag{background:#FFC93C;color:#181829}#pt{font-size:64px;line-height:1.18;font-weight:700;letter-spacing:-1.4px}
+.row{position:absolute;left:70px;width:890px;height:112px;display:flex;gap:16px;font-size:48px;font-weight:800;letter-spacing:-1px}
+.row div{border-radius:18px;display:flex;align-items:center;padding:0 26px;position:relative}
+.q{width:390px;background:#FF5C38}.a{flex:1;border:5px dashed #9a988f}.a i{font-style:normal;position:absolute;inset:-5px;background:#181829;color:#FFFDF6;border-radius:18px;display:flex;align-items:center;padding:0 26px;white-space:nowrap}
+#s5 .p{position:absolute;left:70px;top:500px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:56px 58px 62px;font-size:72px;line-height:1.22;font-weight:700;letter-spacing:-1.5px}#s5 b{color:#FFC93C}
+#s5 .p div+div{margin-top:30px}#s5 .n{position:absolute;left:70px;top:1260px;display:flex;align-items:center;gap:26px;font-size:72px;font-weight:800}
+</style><div id=cap></div>
+<div id=msg><div class=tag id=mt>Your draft</div><p id=m1>Hi Sam, please send <em>the deck</em> to <em>Ops</em> by <em>EOD</em> through the <em>usual channel</em>. Thanks!</p><p id=m2>Hi Sam, please <em>email</em> the <em>Q4 sales slides</em> to <em>Dana in Operations</em> by <em>5 pm London time</em> today. Thanks!</p><div id=bar></div></div>
+<div class=who id=w1><b>✓</b>You</div><div class=who id=w2><b>???</b>Someone new</div>
+<div id=pb><div class=tag>You add</div><div id=pt></div></div>
+<div class=row><div class=q>the deck?</div><div class=a><i>Q4 sales slides</i></div></div>
+<div class=row><div class=q>Ops?</div><div class=a><i>Dana in Operations</i></div></div>
+<div class=row><div class=q>EOD?</div><div class=a><i>5 pm London time</i></div></div>
+<div class=row><div class=q>usual channel?</div><div class=a><i>email</i></div></div>
+<div id=s5><div class=p><div><b>Read this as someone new to the team.</b></div><div>What would confuse you? Quote the exact words.</div></div><div class=n><canvas id=lg width=150 height=150></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},bump=x=>Math.sin(Math.PI*cl(x));
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.3;x.translate(20,10);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const P1='Read this as someone new to the team. ',P2='What would confuse you? Quote the exact words.';let last=-1;
+const sh=(e,v)=>(typeof e=='string'?$(e):e).style.display=v?'':'none';
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;if(s==2)ci=5;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ document.body.style.background=s==5?'#FFC93C':'#FFFDF6';
+ // the message: flips to the clear version in scene 4
+ const fl=cl((t-C[11].a+.1)/.4),after=fl>=.5;sh('#msg',s<5);$('#msg').style.transform=`scaleY(${Math.abs(1-2*fl)})`;
+ sh('#m1',!after);sh('#m2',after);$('#mt').textContent=after?'Clear version':'Your draft';
+ $$('#m1 em').forEach((e,j)=>{e.style.background=t>=C[6+j].a-.05?'#FF5C38':'transparent'});
+ $$('#m2 em').forEach(e=>{e.style.background='#FFFDF6'});
+ const k=(t-C[5].a)/(C[6].a-C[5].a);sh('#bar',k>0&&k<1);$('#bar').style.top=cl(k)*440+'px';
+ // you / someone new
+ sh('#w1',s==0);sh('#w2',s==0);const n=(t-C[1].a-.2)/.35;$('#w2').style.transform=`scale(${1+.1*bump(n)}) rotate(${n>0?2*Math.sin(t*9):0}deg)`;
+ sh('#pb',s==1);if(s==1){$('#pb').style.transform=`translateY(${(1-bk((t-C[2].a+.12)/.45))*950}px)`;
+  const a=cl((t-C[3].a)/((C[3].b-C[3].a)*.9)),b=cl((t-C[4].a)/((C[4].b-C[4].a)*.9));
+  $('#pt').textContent=P1.slice(0,Math.round(P1.length*a))+P2.slice(0,Math.round(P2.length*b))+(b<1&&Math.floor(t*4)%2?'|':'')}
+ // table: questions arrive one by one, then answers fill in
+ const f=C[10],L=f.b-f.a;$$('.row').forEach((e,j)=>{const v=bk((t-C[6+j].a+.08)/.35);sh(e,s>=2&&s<5&&t>C[6+j].a-.08);e.style.top=(960+128*j)+'px';e.style.transform=`translateX(${(v-1)*1000}px)`;
+  e.querySelector('i').style.clipPath=`inset(0 ${100-100*eo((t-f.a-.15-L*.24*j)/.35)}% 0 0)`});
+ sh('#s5',s==5);if(s==5){const a=C[12].a;$('#s5 .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;$('#s5 .n').style.opacity=eo((t-a-.4)/.3)}
+}
+render(0)</script>
