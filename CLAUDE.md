@@ -4,7 +4,7 @@ YouTube channel: ToolSnack, @GetToolSnack. English, for people who use AI tools 
 One video = one tool-agnostic AI trick the viewer can use today. The owner speaks Uzbek: report to him in Uzbek (Latin).
 
 ## Rules that never bend
-- Upload as **private** only. Never set a video public or scheduled: the owner reviews and publishes it himself.
+- Upload the daily video as **public** (owner's decision, 2026-12-23). Nobody reviews it first, so if any check in step 5 fails and you cannot fix it, upload it as private and tell the owner why. Do not change the visibility of older videos unless he asks.
 - One video per date. If today's folder in `videos/` has a `video.json` with a `youtube_id`, stop and say so.
 - Windsor.ai's trial plan allows 1 YouTube upload a day (resets at midnight Pacific, 13:00 in Tashkent in winter). If it answers that the limit is reached, nothing was uploaded: send the owner the file, keep `youtube_id: null`, and say so.
 - Call the upload once. If it errors or times out, do not call it again: the video may already be there. Record `"youtube_id": "unknown"` and report it.
@@ -20,9 +20,9 @@ One video = one tool-agnostic AI trick the viewer can use today. The owner speak
    - `page.html`: 1080x1920, defines `window.render(t)`, reads timings from `__D__`. Everything is a pure function of t.
    - `sfx.json` (optional): `pop`, `thud`, `typing` tied to a line by `cue`, `at` (0-1 of the line), `plus` (seconds).
 4. `python3 tools/tts.py <dir>`, then `python3 tools/film.py <dir> test <times>` at each scene's busiest moment. Look at `build/sheet.png`: no overflow, no overlap, no empty window, readable on a phone. Fix, then `python3 tools/film.py <dir> full`.
-5. Check `video.mp4`: 1080x1920, has sound, under 100 MB, and frames from the final file look right.
+5. Check `video.mp4`: 1080x1920, has sound, under 100 MB, and frames from the final file look right. Read every on-screen and spoken line once more: correct English, the example is consistent, no rule above is broken.
 6. Write `video.json` (same fields as the first video, `youtube_id: null`), tick the topic, commit, push to `main`.
-7. Upload with the Windsor.ai connector's `youtube_upload_video`: take the ToolSnack account id from `get_connectors`; `video_url` = `https://raw.githubusercontent.com/abdurazzaqovmuhammad43-blip/youtube-auto/main/videos/<folder>/video.mp4`; `privacy_status: private`, `category_id: "28"`, `made_for_kids: false`. Description ends with "Voiceover is AI-generated." and 2-3 hashtags.
+7. Upload with the Windsor.ai connector's `youtube_upload_video`: take the ToolSnack account id from `get_connectors`; `video_url` = `https://raw.githubusercontent.com/abdurazzaqovmuhammad43-blip/youtube-auto/main/videos/<folder>/video.mp4`; `privacy_status: public`, no `publish_at`, `category_id: "28"`, `made_for_kids: false`. Description ends with "Voiceover is AI-generated." and 2-3 hashtags.
 8. Save the returned id in `video.json`, commit, push.
 
 ## Craft
