@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+{"s":0,"x":"12 emails later.","say":"Twelve emails later.","gap":0.1},
+{"s":0,"x":"What did you actually decide?","gap":0.5},
+{"s":1,"x":"Paste the thread into AI and ask:","say":"Paste the thread into A I and ask:","gap":0.15},
+{"s":1,"x":"","say":"Sort this into three lists: decisions, open questions, next steps.","gap":0.1},
+{"s":1,"x":"","say":"Put a name on each step.","gap":0.4},
+{"s":2,"x":"Now it reads like this.","gap":0.15},
+{"s":2,"x":"","say":"Decided: launch on March third, with forty guests.","gap":0.15},
+{"s":2,"x":"","say":"Still open: who books the venue?","gap":0.15},
+{"s":2,"x":"","say":"Next: Lee drafts the press note by Friday.","gap":0.5},
+{"s":3,"x":"Check each line against the emails.","gap":0.8},
+{"s":4,"x":"Try it on your longest thread.","gap":1.8}]}

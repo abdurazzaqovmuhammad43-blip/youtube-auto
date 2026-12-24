@@ -8,7 +8,7 @@
 - [x] Ask for three different options before asking for the final version
 - [x] Make AI argue against your plan before you commit to it
 - [x] Ask AI what would confuse a first-time reader of your draft, quoting the exact words
-- [ ] Turn a long email thread into three lists: decisions, open questions, next steps
+- [x] Turn a long email thread into three lists: decisions, open questions, next steps
 - [ ] Practice a hard conversation: AI plays the other person, then gives feedback
 - [ ] Turn a long set of instructions into a numbered checklist you can tick off
 - [ ] Set an audience and a word limit: explain it to a new hire in 50 words
