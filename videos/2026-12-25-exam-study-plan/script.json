@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+{"s":0,"x":"Exam in 6 days.","say":"Exam in six days.","gap":0.1},
+{"s":0,"x":"Where do you even start?","gap":0.5},
+{"s":1,"x":"Tell AI three things, then ask:","say":"Tell A I three things, then ask:","gap":0.2},
+{"s":1,"x":"","say":"My biology exam is in six days.","gap":0.1},
+{"s":1,"x":"","say":"Topics: cells, genetics, ecology, evolution.","gap":0.1},
+{"s":1,"x":"","say":"I have one hour a day.","gap":0.1},
+{"s":1,"x":"","say":"Make a day-by-day plan. The last day is review only.","gap":0.4},
+{"s":2,"x":"Now every day has one job.","gap":0.1},
+{"s":2,"x":"","say":"One topic a day, a practice test, then review.","gap":0.6},
+{"s":3,"x":"Part 2 tomorrow: flashcards from your notes.","gap":0.15},
+{"s":3,"x":"Follow so you don't miss it.","gap":1.6}]}

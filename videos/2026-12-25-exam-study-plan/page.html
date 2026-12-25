@@ -1,0 +1,60 @@
+<!doctype html><meta charset=utf8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFFDF6;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#badge{position:absolute;left:70px;top:205px;height:66px;display:flex;align-items:center;gap:14px;background:#181829;color:#FFFDF6;border-radius:40px;padding:0 28px 4px;font-size:38px;font-weight:800;letter-spacing:-.4px}
+#badge b{color:#FFC93C}
+#cap{position:absolute;left:70px;top:298px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px}
+#cap span{display:inline-block;margin-right:.24em}
+.row{position:absolute;left:70px;width:890px;height:108px;display:flex;gap:14px}
+.row .d{flex:none;width:200px;border-radius:20px;background:#181829;color:#FFFDF6;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:800;letter-spacing:-.8px}
+.row .j{flex:1;border-radius:20px;border:5px dashed #b9b6ad;position:relative;display:flex;align-items:center;padding:0 30px;font-size:50px;font-weight:800;letter-spacing:-1px;color:#b9b6ad}
+.row .j i{font-style:normal;position:absolute;inset:-5px;border-radius:20px;display:flex;align-items:center;padding:0 30px;color:#181829}
+.row.ex .d{background:#FF5C38}.row.ex .j{border:5px solid #FF5C38;color:#FF5C38}
+.chip{position:absolute;background:#FFC93C;border:5px solid #181829;border-radius:60px;padding:14px 34px 20px;font-size:54px;font-weight:800;letter-spacing:-1px;box-shadow:8px 8px 0 #181829}
+#form{position:absolute;left:70px;top:560px;width:890px;background:#fff;border:6px solid #181829;border-radius:32px;padding:20px 40px 30px}
+.f{padding:22px 0;border-bottom:4px solid #ece9df}.f:last-child{border:0}
+.f small{display:block;font-size:34px;font-weight:800;color:#FF5C38;letter-spacing:.5px;text-transform:uppercase;margin-bottom:6px}
+.f div{font-size:54px;line-height:1.18;font-weight:700;letter-spacing:-1.2px;min-height:64px}
+.f.ask{background:#181829;color:#FFFDF6;margin:8px -24px 0;padding:24px 24px;border-radius:22px}.f.ask small{color:#FFC93C}
+#s3 .p{position:absolute;left:70px;top:640px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:48px 54px 54px}
+#s3 .p small{display:inline-block;background:#FFC93C;color:#181829;border-radius:14px;padding:6px 22px 10px;font-size:40px;font-weight:800}
+#s3 .p div{margin-top:24px;font-size:76px;line-height:1.1;font-weight:800;letter-spacing:-1.8px}
+.card{display:flex;gap:18px;margin-top:34px}.card span{flex:1;height:150px;border-radius:20px;background:#FFFDF6;color:#181829;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800;text-align:center;padding:0 14px;line-height:1.1}
+.card span+span{background:#FFC93C}
+#fol{position:absolute;left:70px;top:1210px;height:120px;border-radius:60px;background:#FF5C38;color:#FFFDF6;display:flex;align-items:center;padding:0 54px 6px;font-size:62px;font-weight:800;letter-spacing:-1px}
+#s3 .n{position:absolute;left:470px;top:1200px;display:flex;align-items:center;gap:12px;font-size:56px;font-weight:800}
+</style>
+<div id=badge><b>AI for exams</b>· Part 1/5</div><div id=cap></div>
+<div id=cal></div>
+<div class=chip>Cells</div><div class=chip>Genetics</div><div class=chip>Ecology</div><div class=chip>Evolution</div>
+<div id=form><div class=f><small>Exam</small><div id=f0></div></div><div class=f><small>Topics</small><div id=f1></div></div><div class=f><small>Time</small><div id=f2></div></div><div class="f ask"><small>Ask</small><div id=f3></div></div></div>
+<div id=s3><div class=p><small>Part 2 tomorrow</small><div>Flashcards from your notes</div><div class=card><span>What does a ribosome do?</span><span>Builds proteins</span></div></div><div id=fol>Follow</div><div class=n><canvas id=lg width=120 height=120></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},bump=x=>Math.sin(Math.PI*cl(x));
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.05;x.translate(14,6);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const PLAN=[['Cells','#FFC93C'],['Genetics','#FFC93C'],['Ecology','#FFC93C'],['Evolution','#FFC93C'],['Practice test','#181829'],['Review mistakes','#FF5C38']];
+$('#cal').innerHTML=PLAN.map((p,j)=>`<div class=row><div class=d>Day ${j+1}</div><div class=j>?<i style="background:${p[1]};color:${p[1]=='#FFC93C'?'#181829':'#FFFDF6'}">${p[0]}</i></div></div>`).join('')+`<div class="row ex"><div class=d>Exam</div><div class=j>Biology</div></div>`;
+const F=['Biology, in 6 days','cells, genetics, ecology, evolution','1 hour a day','Make a day-by-day plan. The last day is review only.'];
+const CH=[[330,690,-8],[560,830,6],[300,1030,5],[540,1215,-6]];
+let last=-1;const sh=(e,v)=>(typeof e=='string'?$(e):e).style.display=v?'':'none';
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ document.body.style.background=s==3?'#FFC93C':'#FFFDF6';
+ // calendar: empty in scene 0, fills in scene 2
+ const g=eo((t-C[2].a+.12)/.4),back=eo((t-C[7].a+.12)/.4);sh('#cal',s==0||s==2);
+ const L0=C[7].a+.4,L1=C[8].b-.3;
+ $$('.row').forEach((e,j)=>{e.style.top=(540+122*j)+'px';
+  if(s==0)e.style.opacity=1;else{e.style.opacity=back;e.style.transform=`translateY(${(1-back)*40}px)`}
+  const q=e.querySelector('i');if(q){const at=L0+(L1-L0)*j/6;q.style.clipPath=`inset(0 ${100-100*eo((t-at)/.3)}% 0 0)`}});
+ // loose topic chips float over the empty calendar, then fly into the form
+ $$('.chip').forEach((e,j)=>{const[x,y,r]=CH[j];sh(e,s==0||(s==1&&g<1));e.style.left=x+'px';e.style.top=(y+(640-y)*g)+'px';
+  e.style.transform=`rotate(${r+3*Math.sin(t*2.4+j)}deg) translateY(${6*Math.sin(t*3+j*2)}px) scale(${1-.6*g})`;e.style.opacity=1-g});
+ sh('#form',s==1);if(s==1){$('#form').style.transform=`scale(${.9+.1*bk((t-C[2].a)/.4)})`;$('#form').style.opacity=eo((t-C[2].a)/.3);
+  F.forEach((f,j)=>{const cc=C[3+j],a=cl((t-cc.a)/((cc.b-cc.a)*.9));$('#f'+j).textContent=f.slice(0,Math.round(f.length*a))+(a>0&&a<1&&Math.floor(t*4)%2?'|':'')})}
+ sh('#s3',s==3);if(s==3){const a=C[9].a;$('#s3 .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;
+  const card=$$('.card span');card[0].style.opacity=eo((t-a-.6)/.3);card[1].style.opacity=eo((t-a-1.2)/.3);
+  const b=C[10].a;$('#fol').style.transform=`scale(${bk((t-b+.1)/.35)*(1+.05*bump((t-b-.6)/.5))})`;$('#s3 .n').style.opacity=eo((t-b-.3)/.3)}
+}
+render(0)</script>
