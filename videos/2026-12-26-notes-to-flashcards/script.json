@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+{"s":0,"x":"A full page of lecture notes.","gap":0.1},
+{"s":0,"x":"Rereading it? Try this instead.","gap":0.4},
+{"s":1,"x":"Paste your notes into AI, then ask:","say":"Paste your notes into A I, then ask:","gap":0.2},
+{"s":1,"x":"","say":"Turn these notes into flashcards.","gap":0.1},
+{"s":1,"x":"","say":"Question on the front, short answer on the back.","gap":0.1},
+{"s":1,"x":"","say":"One fact per card.","gap":0.4},
+{"s":2,"x":"This page is now 7 cards.","say":"This page is now seven cards.","gap":0.2},
+{"s":2,"x":"Read the question. Say the answer. Then flip.","gap":2.2},
+{"s":3,"x":"Part 3 tomorrow: when a topic just won't click.","gap":0.15},
+{"s":3,"x":"Follow so you don't miss it.","gap":1.6}]}
