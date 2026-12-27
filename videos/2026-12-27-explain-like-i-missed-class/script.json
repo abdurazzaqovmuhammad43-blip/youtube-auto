@@ -1,0 +1,16 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+{"s":0,"x":"Your textbook says this.","gap":0.1},
+{"s":0,"x":"Still lost? Try this.","gap":0.4},
+{"s":1,"x":"Paste the topic, then ask:","gap":0.2},
+{"s":1,"x":"","say":"Explain this as if I missed the class.","gap":0.1},
+{"s":1,"x":"","say":"Use simple words.","gap":0.1},
+{"s":1,"x":"","say":"Then ask me one question to check.","gap":0.4},
+{"s":2,"x":"Same topic, plain words:","gap":0.1},
+{"s":2,"x":"","say":"Earth is tilted.","gap":0.15},
+{"s":2,"x":"","say":"In June, the north leans toward the Sun.","gap":0.15},
+{"s":2,"x":"","say":"More direct light, longer days. Summer.","gap":0.5},
+{"s":3,"x":"Then it checks you:","gap":0.1},
+{"s":3,"x":"","say":"In June, is it summer or winter in Australia?","gap":1.0},
+{"s":3,"x":"Winter. The south leans away.","gap":0.7},
+{"s":4,"x":"Part 4 tomorrow: what a strict examiner takes marks off for.","gap":0.15},
+{"s":4,"x":"Follow so you don't miss it.","gap":1.6}]}

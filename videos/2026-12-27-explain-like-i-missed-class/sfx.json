@@ -1,0 +1,6 @@
+[{"type":"thud","cue":0,"plus":0.2},{"type":"pop","cue":0,"plus":0.4,"f":420},{"type":"pop","cue":0,"plus":1.1,"f":460},
+{"type":"thud","cue":2,"plus":0.35},
+{"type":"typing","cue":3,"n":22},{"type":"typing","cue":4,"n":10},{"type":"typing","cue":5,"n":20},
+{"type":"thud","cue":6,"plus":0.15},{"type":"pop","cue":7,"plus":0.1,"f":500},{"type":"pop","cue":8,"plus":0.1,"f":540},{"type":"pop","cue":9,"plus":0.1,"f":580},
+{"type":"thud","cue":10,"plus":0.0},{"type":"pop","cue":12,"plus":0.0,"f":640},
+{"type":"thud","cue":13,"plus":0.05},{"type":"pop","cue":14,"plus":0.1,"f":620}]

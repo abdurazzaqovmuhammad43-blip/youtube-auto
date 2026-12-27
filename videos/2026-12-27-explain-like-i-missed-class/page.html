@@ -1,0 +1,96 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Cav;src:url(../../../tools/fonts/caveat-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFFDF6;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#badge{position:absolute;left:70px;top:205px;height:66px;display:flex;align-items:center;gap:14px;background:#181829;color:#FFFDF6;border-radius:40px;padding:0 28px 4px;font-size:38px;font-weight:800;letter-spacing:-.4px;z-index:5}
+#badge b{color:#FFC93C}
+#cap{position:absolute;left:70px;top:298px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px;z-index:5}
+#cap span{display:inline-block;margin-right:.24em}
+#book{position:absolute;left:90px;top:580px;width:850px;height:820px;background:#fff;border:5px solid #181829;border-radius:14px 26px 26px 14px;box-shadow:12px 12px 0 #181829;padding:50px 60px;transform-origin:0 0;overflow:hidden}
+#book:before{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,#e9e4d6,#fff)}
+#book h5{font-size:34px;font-weight:800;color:#8d8a80;letter-spacing:.6px;margin-bottom:26px}
+#book p{font-family:Georgia,"Times New Roman",serif;font-size:56px;line-height:1.42;color:#2b2b45}
+#book .q{position:relative;white-space:nowrap}
+#book .q i{position:absolute;left:-14px;right:-14px;top:2px;bottom:-4px;border:5px solid #FF5C38;border-radius:50%}
+#book .q u{position:absolute;right:-34px;top:-46px;font-family:Cav;font-size:76px;color:#FF5C38;text-decoration:none;font-style:normal}
+#book .bar{height:26px;background:#ebe8df;border-radius:13px;margin-top:30px}
+#note{position:absolute;left:110px;top:930px;width:850px;background:#FFC93C;border-radius:8px;padding:44px 50px 50px;box-shadow:10px 12px 0 #181829;border:5px solid #181829;transform-origin:50% 0}
+#note:before{content:"";position:absolute;left:50%;top:-30px;width:180px;height:56px;margin-left:-90px;background:rgba(255,253,246,.8);border:3px solid #181829;transform:rotate(-3deg)}
+#note h4{font-size:34px;font-weight:800;letter-spacing:.8px;color:#181829;opacity:.7}
+.pl{font-size:56px;line-height:1.15;font-weight:800;letter-spacing:-1.2px;min-height:64px;margin-top:16px}
+#board{position:absolute;left:70px;top:560px;width:890px;height:880px;background:#181829;border-radius:40px;color:#FFFDF6;overflow:hidden}
+#board svg{position:absolute;left:0;top:10px}
+#steps{position:absolute;left:46px;top:430px;width:800px}
+.st{display:flex;gap:28px;align-items:flex-start;margin-bottom:30px}
+.st b{flex:none;width:76px;height:76px;border-radius:50%;background:#FFC93C;color:#181829;font-size:46px;font-weight:800;display:flex;align-items:center;justify-content:center;padding-bottom:4px}
+.st span{font-size:54px;line-height:1.12;font-weight:800;letter-spacing:-1.2px;padding-top:4px}
+#quiz{position:absolute;left:70px;top:600px;width:890px;background:#fff;border:6px solid #181829;border-radius:36px;box-shadow:12px 12px 0 #181829;padding:44px 50px 50px}
+#quiz small{display:inline-block;background:#FF5C38;color:#FFFDF6;font-size:36px;font-weight:800;letter-spacing:.6px;border-radius:14px;padding:6px 20px 10px}
+#quiz .qq{margin-top:28px;font-size:74px;line-height:1.1;font-weight:800;letter-spacing:-1.8px}
+#opts{display:flex;gap:30px;margin-top:44px}
+#opts div{flex:1;height:150px;border:6px solid #181829;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:16px;font-size:64px;font-weight:800;background:#FFFDF6}
+#why{margin-top:34px;font-family:Cav;font-size:64px;color:#FF5C38;line-height:1.1}
+#s4 .p{position:absolute;left:70px;top:740px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:48px 54px 54px}
+#s4 .p small{display:inline-block;background:#FFC93C;color:#181829;border-radius:14px;padding:6px 22px 10px;font-size:40px;font-weight:800}
+#s4 .p div{margin-top:24px;font-size:72px;line-height:1.1;font-weight:800;letter-spacing:-1.8px}
+#fol{position:absolute;left:70px;top:1240px;height:120px;border-radius:60px;background:#FF5C38;color:#FFFDF6;display:flex;align-items:center;padding:0 54px 6px;font-size:62px;font-weight:800;letter-spacing:-1px}
+#s4 .n{position:absolute;left:470px;top:1230px;display:flex;align-items:center;gap:12px;font-size:56px;font-weight:800}
+</style>
+<div id=badge><b>AI for exams</b>· Part 3/5</div><div id=cap></div>
+<div id=book><h5>CHAPTER 6 · EARTH AND THE SUN</h5><p>Seasons result from the <span class=q><i></i><u>?</u>obliquity of the ecliptic</span>, which changes the <span class=q><i></i><u>?</u>insolation</span> received at a given latitude over the year.</p><div class=bar></div><div class=bar style="width:82%"></div><div class=bar style="width:90%"></div></div>
+<div id=note><h4>YOUR PROMPT</h4><div class=pl id=p0></div><div class=pl id=p1></div><div class=pl id=p2></div></div>
+<div id=board><svg width=890 height=410 viewBox="0 0 890 410">
+<text x=48 y=70 font-family=Cav font-size=64 fill="#FF5C38">June</text>
+<g id=sun><circle cx=190 cy=220 r=86 fill="#FFC93C"/><g stroke="#FFC93C" stroke-width=10 stroke-linecap=round id=sr></g></g>
+<g id=rays stroke="#FFC93C" stroke-width=8 stroke-linecap=round fill="#FFC93C"></g>
+<g id=earth transform="rotate(0 650 220)">
+<circle cx=650 cy=220 r=118 fill="#FFFDF6"/>
+<path id=nh d="M532,220 A118,118 0 0 1 768,220 Z" fill="#FFC93C"/>
+<circle cx=650 cy=220 r=118 fill=none stroke="#FFFDF6" stroke-width=6 />
+<line x1=532 y1=220 x2=768 y2=220 stroke="#181829" stroke-width=5 stroke-dasharray="14 10"/>
+<line x1=650 y1=62 x2=650 y2=378 stroke="#FF5C38" stroke-width=8 stroke-linecap=round />
+<text id=nl x=650 y=48 text-anchor=middle font-size=40 font-weight=800 fill="#FFFDF6">N</text>
+<text x=650 y=412 text-anchor=middle font-size=40 font-weight=800 fill="#FFFDF6">S</text>
+</g></svg>
+<div id=steps><div class=st><b>1</b><span>Earth is tilted.</span></div><div class=st><b>2</b><span>In June, the north leans toward the Sun.</span></div><div class=st><b>3</b><span>More direct light, longer days: summer.</span></div></div></div>
+<div id=quiz><small>CHECK QUESTION</small><div class=qq>In June, is it summer or winter in Australia?</div><div id=opts><div id=o1>Summer</div><div id=o2>Winter</div></div><div id=why>The south leans away from the Sun.</div></div>
+<div id=s4><div class=p><small>Part 4 tomorrow</small><div>Your answer, marked like a strict examiner would</div></div><div id=fol>Follow</div><div class=n><canvas id=lg width=120 height=120></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},bump=x=>Math.sin(Math.PI*cl(x));
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.05;x.translate(14,6);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const NS='http://www.w3.org/2000/svg',mk=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+for(let k=0;k<8;k++){const a=k*Math.PI/4;mk('line',{x1:190+Math.cos(a)*104,y1:220+Math.sin(a)*104,x2:190+Math.cos(a)*128,y2:220+Math.sin(a)*128},$('#sr'))}
+const RY=[[150,148],[220,192],[290,236]],RL=RY.map(([y0,y1])=>mk('line',{x1:300,y1:y0,x2:300,y2:y0},$('#rays')));
+const P=['Explain this as if I missed the class.','Use simple words.','Then ask me one question to check.'];
+let last=-1;const sh=(e,v)=>(typeof e=='string'?$(e):e).style.display=v?'':'none';
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ document.body.style.background=s==4?'#FFC93C':'#FFFDF6';
+ // scene 0-1: textbook, hard words circled; then it shrinks and the sticky note lands
+ const bo=$('#book');sh(bo,s<=1||(s==2&&t<C[6].a+.5));
+ $$('#book .q').forEach((e,j)=>{const a=-.4+j*.6,g=eo((t-a)/.35);e.querySelector('i').style.clipPath=`inset(0 ${100-100*g}% 0 0)`;e.querySelector('u').style.opacity=g;e.querySelector('u').style.transform=`rotate(${12*Math.sin(t*3+j)}deg) scale(${bk((t-a-.2)/.3)})`});
+ if(s==0)bo.style.transform=`translate(0,0) rotate(${-1+.3*Math.sin(t*1.5)}deg)`;
+ const g1=eio((t-C[2].a+.1)/.5);
+ if(s>=1){bo.style.transform=`translate(${-20*g1}px,${-20*g1}px) scale(${1-.5*g1}) rotate(${-1-2*g1}deg)`}
+ sh('#note',s==1);if(s==1){const n=$('#note'),a=C[2].a+.3;n.style.opacity=eo((t-a)/.25);n.style.transform=`translateY(${-60*(1-eo((t-a)/.35))}px) rotate(${2-2*bk((t-a)/.45)+1.5}deg)`;
+  P.forEach((f,j)=>{const cc=C[3+j],a=cl((t-cc.a)/((cc.b-cc.a)*.9));$('#p'+j).textContent=f.slice(0,Math.round(f.length*a))+(a>0&&a<1&&Math.floor(t*4)%2?'|':'')})}
+ // scene 2: board with tilted Earth
+ sh('#board',s==2);if(s==2){const a=C[6].a,b=$('#board');bo.style.opacity=1-eo((t-a)/.4);
+  b.style.opacity=eo((t-a-.15)/.3);b.style.transform=`scale(${.9+.1*bk((t-a-.15)/.45)})`;
+  const tilt=eio((t-C[7].a)/.7);$('#earth').setAttribute('transform',`rotate(${-23*tilt} 650 220)`);
+  const lit=eo((t-C[8].a-.2)/.5);$('#nh').style.opacity=lit;
+  RL.forEach((l,j)=>{const g=eo((t-C[8].a-.3-j*.12)/.45),[y0,y1]=RY[j],x1=300+(530-300)*g;l.setAttribute('x2',x1);l.setAttribute('y2',y0+(y1-y0)*g);l.style.opacity=g>0?1:0});
+  $('#sun').style.transform=`scale(${1+.03*Math.sin(t*4)})`;$('#sun').style.transformOrigin='190px 220px';
+  $$('.st').forEach((e,j)=>{const g=eo((t-C[7+j].a+.05)/.3);e.style.opacity=g;e.style.transform=`translateX(${-40*(1-g)}px)`});
+  $$('.st b')[2].style.background=t>C[9].a+1.4?'#FF5C38':'#FFC93C'}
+ // scene 3: check question
+ sh('#quiz',s==3);if(s==3){const a=C[10].a,q=$('#quiz');q.style.transform=`scale(${.9+.1*bk((t-a+.1)/.4)})`;q.style.opacity=eo((t-a+.1)/.25);
+  $('#opts').style.opacity=eo((t-C[11].a-.6)/.3);
+  const an=eo((t-C[12].a+.05)/.3);$('#o2').style.background=an>.5?'#FFC93C':'#FFFDF6';$('#o2').innerHTML=an>.5?'Winter ✓':'Winter';$('#o2').style.transform=`scale(${1+.08*bump((t-C[12].a+.05)/.4)})`;
+  $('#o1').style.opacity=1-.6*an;$('#why').style.opacity=eo((t-C[12].a-.4)/.3)}
+ sh('#s4',s==4);if(s==4){const a=C[13].a;$('#s4 .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;
+  const b=C[14].a;$('#fol').style.transform=`scale(${bk((t-b+.1)/.35)*(1+.05*bump((t-b-.6)/.5))})`;$('#s4 .n').style.opacity=eo((t-b-.3)/.3)}
+}
+render(0)</script>
