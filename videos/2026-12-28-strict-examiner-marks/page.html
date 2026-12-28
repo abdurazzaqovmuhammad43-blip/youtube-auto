@@ -1,0 +1,79 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Cav;src:url(../../../tools/fonts/caveat-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFFDF6;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#badge{position:absolute;left:70px;top:205px;height:66px;display:flex;align-items:center;gap:14px;background:#181829;color:#FFFDF6;border-radius:40px;padding:0 28px 4px;font-size:38px;font-weight:800;letter-spacing:-.4px;z-index:5}
+#badge b{color:#FFC93C}
+#cap{position:absolute;left:70px;top:298px;width:890px;font-size:92px;line-height:1.07;font-weight:800;letter-spacing:-2.2px;z-index:5}
+#cap.sm{font-size:70px;letter-spacing:-1.6px}
+#cap span{display:inline-block;margin-right:.24em}
+#sheet{position:absolute;left:70px;top:560px;width:890px;height:900px;background:#fff;border:5px solid #181829;border-radius:18px;box-shadow:12px 12px 0 #181829;padding:40px 46px;transform-origin:0 0;overflow:hidden;
+ background-image:repeating-linear-gradient(#fff 0 90px,#dfe6f2 90px 93px);background-position:0 28px}
+#sheet:after{content:"";position:absolute;right:150px;top:0;bottom:0;width:4px;background:#FF5C38;opacity:.45}
+#sheet h5{font-size:32px;font-weight:800;color:#8d8a80;letter-spacing:.6px;background:#fff;display:inline-block}
+#qt{font-size:50px;line-height:1.15;font-weight:800;letter-spacing:-1px;margin-top:12px;width:620px;background:#fff}
+#score{position:absolute;right:28px;top:26px;width:200px;height:200px;border-radius:50%;border:7px solid #FF5C38;color:#FF5C38;font-family:Cav;font-size:104px;display:flex;align-items:center;justify-content:center;transform-origin:50% 50%;background:#fff}
+.ans{position:absolute;left:46px;top:310px;width:680px;font-family:Cav;font-size:74px;line-height:90px;color:#2a3a8a}
+#die{position:relative;white-space:nowrap}
+#die i{position:absolute;left:-8px;right:-8px;top:50%;height:7px;background:#FF5C38;border-radius:4px;transform:rotate(-6deg)}
+#die u{position:absolute;left:-10px;top:-34px;font-size:46px;color:#FF5C38;text-decoration:none;white-space:nowrap;line-height:1}
+#notes{position:absolute;left:46px;top:600px;width:820px}
+.nt{display:flex;align-items:center;gap:18px;height:90px}
+.nt b{flex:none;width:96px;height:64px;border-radius:32px;background:#FF5C38;color:#fff;font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;padding-bottom:4px}
+.nt span{font-family:Cav;font-size:56px;color:#FF5C38;line-height:1}
+#ticks{position:absolute;right:40px;top:300px;width:90px}
+#ticks div{height:90px;font-size:64px;font-weight:800;color:#181829;display:flex;align-items:center;justify-content:center}
+#card{position:absolute;left:70px;top:1090px;width:890px;background:#181829;color:#FFFDF6;border-radius:36px;padding:36px 48px 44px;box-shadow:12px 12px 0 #FFC93C}
+#card h4{font-size:32px;font-weight:800;letter-spacing:.8px;color:#FFC93C}
+.pl{font-size:52px;line-height:1.15;font-weight:800;letter-spacing:-1.1px;min-height:60px;margin-top:14px}
+#s4 .p{position:absolute;left:70px;top:740px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:48px 54px 54px}
+#s4 .p small{display:inline-block;background:#FFC93C;color:#181829;border-radius:14px;padding:6px 22px 10px;font-size:40px;font-weight:800}
+#s4 .p div{margin-top:24px;font-size:72px;line-height:1.1;font-weight:800;letter-spacing:-1.8px}
+#fol{position:absolute;left:70px;top:1240px;height:120px;border-radius:60px;background:#FF5C38;color:#FFFDF6;display:flex;align-items:center;padding:0 54px 6px;font-size:62px;font-weight:800;letter-spacing:-1px}
+#s4 .n{position:absolute;left:470px;top:1230px;display:flex;align-items:center;gap:12px;font-size:56px;font-weight:800}
+</style>
+<div id=badge><b>AI for exams</b>· Part 4/5</div><div id=cap></div>
+<div id=sheet><h5>BIOLOGY · 3 MARKS</h5><div id=qt>Explain why enzymes stop working at high temperatures.</div>
+<div id=score>?/3</div>
+<div class=ans id=a1>Enzymes <span id=die><i></i><u>denatured?</u>die</span> when it gets too hot, so they stop working.</div>
+<div class=ans id=a2>High heat denatures the enzyme. Its active site changes shape, so the substrate can't fit.</div>
+<div id=notes><div class=nt><b>−1</b><span>Not alive. Say "denatured".</span></div><div class=nt><b>−1</b><span>Active site changing shape?</span></div><div class=nt><b>−1</b><span>Substrate can't fit?</span></div></div>
+<div id=ticks><div>✓</div><div>✓</div><div>✓</div></div>
+</div>
+<div id=card><h4>YOUR PROMPT</h4><div class=pl id=p0></div><div class=pl id=p1></div></div>
+<div id=s4><div class=p><small>Part 5 tomorrow</small><div>A cheat sheet of only what you got wrong</div></div><div id=fol>Follow</div><div class=n><canvas id=lg width=120 height=120></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},bump=x=>Math.sin(Math.PI*cl(x));
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.05;x.translate(14,6);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const P=['Mark this like a strict examiner.',"List every mark you'd take off, and why."];
+let last=-1;const sh=(e,v)=>(typeof e=='string'?$(e):e).style.display=v?'':'none';
+function render(t){
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');$('#cap').className=c.x.length>30?'sm':'';last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ document.body.style.background=s==4?'#FFC93C':'#FFFDF6';
+ const sh0=$('#sheet');sh(sh0,s<=3);
+ // scene 1: sheet shrinks up, prompt card types
+ const g1=s==1?eio((t-C[2].a+.1)/.5):(s==2?1-eio((t-C[5].a+.1)/.45):0);
+ sh0.style.transform=`translate(${40*g1}px,${-10*g1}px) scale(${1-.42*g1}) rotate(${(s==0?-.6+.3*Math.sin(t*1.5):0)-1.5*g1}deg)`;
+ sh('#card',s==1);if(s==1){const n=$('#card'),a=C[2].a+.35;n.style.opacity=eo((t-a)/.25);n.style.transform=`translateY(${80*(1-eo((t-a)/.4))}px)`;
+  P.forEach((f,j)=>{const cc=C[3+j],a=cl((t-cc.a)/((cc.b-cc.a)*.9));$('#p'+j).textContent=f.slice(0,Math.round(f.length*a))+(a>0&&a<1&&Math.floor(t*4)%2?'|':'')})}
+ // scene 2: red pen marks
+ const sc=$('#score');
+ const m=j=>s>=2?eo((t-C[6+j].a-.05)/.35):0;
+ $('#die i').style.clipPath=`inset(0 ${100-100*m(0)}% 0 0)`;$('#die u').style.opacity=m(0);
+ $$('.nt').forEach((e,j)=>{const g=m(j);e.style.opacity=s==3?0:g;e.style.transform=`translateX(${-40*(1-g)}px)`;e.querySelector('b').style.transform=`scale(${s>=2?bk((t-C[6+j].a)/.35):0})`});
+ const lost=s==2?[0,1,2].filter(j=>t>=C[6+j].a+.15).length:0;
+ // scene 3: rewrite, full marks
+ const r=s==3?eo((t-C[9].a-.1)/.4):0,full=s==3&&t>=C[10].a-.05;
+ $('#a1').style.opacity=1-r;$('#a2').style.opacity=r;$('#a2').style.transform=`translateY(${30*(1-r)}px)`;
+ $$('#ticks div').forEach((e,j)=>{const g=s==3?bk((t-C[9].a-.6-j*.25)/.3):0;e.style.transform=`scale(${g})`});
+ sc.textContent=s<2?'?/3':(s==2?(3-lost)+'/3':(full?'3/3':'?/3'));
+ if(s==2)sc.textContent=lost?(3-lost)+'/3':'?/3';
+ sc.style.background=full?'#FFC93C':'#fff';sc.style.borderColor=full?'#181829':'#FF5C38';sc.style.color=full?'#181829':'#FF5C38';
+ let pul=0;if(s==2)[0,1,2].forEach(j=>pul+=bump((t-C[6+j].a-.15)/.3));if(full)pul=bump((t-C[10].a+.05)/.4);
+ sc.style.transform=`scale(${1+.14*pul}) rotate(${-8+3*Math.sin(t*2)}deg)`;
+ sh('#s4',s==4);if(s==4){const a=C[11].a;$('#s4 .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;
+  const b=C[12].a;$('#fol').style.transform=`scale(${bk((t-b+.1)/.35)*(1+.05*bump((t-b-.6)/.5))})`;$('#s4 .n').style.opacity=eo((t-b-.3)/.3)}
+}
+render(0)</script>

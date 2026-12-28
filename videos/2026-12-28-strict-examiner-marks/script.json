@@ -1,0 +1,76 @@
+{
+"voice": "am_michael",
+"speed": 1.1,
+"lines": [
+{
+"s": 0,
+"x": "Your answer looks fine.",
+"gap": 0.1
+},
+{
+"s": 0,
+"x": "A strict examiner disagrees.",
+"gap": 0.4
+},
+{
+"s": 1,
+"x": "Paste the question and your answer, then ask:",
+"gap": 0.2
+},
+{
+"s": 1,
+"x": "",
+"say": "Mark this like a strict examiner.",
+"gap": 0.1
+},
+{
+"s": 1,
+"x": "",
+"say": "List every mark you'd take off, and why.",
+"gap": 0.4
+},
+{
+"s": 2,
+"x": "It marks you down:",
+"gap": 0.1
+},
+{
+"s": 2,
+"x": "",
+"say": "Enzymes aren't alive. Say denatured.",
+"gap": 0.15
+},
+{
+"s": 2,
+"x": "",
+"say": "Never mentions the active site changing shape.",
+"gap": 0.15
+},
+{
+"s": 2,
+"x": "",
+"say": "Never says the substrate can't fit.",
+"gap": 0.5
+},
+{
+"s": 3,
+"x": "Fix those three. Mark again.",
+"gap": 0.6
+},
+{
+"s": 3,
+"x": "Full marks.",
+"gap": 0.5
+},
+{
+"s": 4,
+"x": "Part 5 tomorrow: a cheat sheet of only what you got wrong.",
+"gap": 0.15
+},
+{
+"s": 4,
+"x": "Follow so you don't miss it.",
+"gap": 1.6
+}
+]
+}
