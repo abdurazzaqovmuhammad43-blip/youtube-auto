@@ -17,7 +17,7 @@
 - [x] Part 2/5: Turn your lecture notes into flashcards: question on the front, short answer on the back
 - [x] Part 3/5: Stuck on a topic? Ask AI to explain it as if you missed the class, then ask you one question to check
 - [x] Part 4/5: Paste your own answer to a practice question and ask what a strict examiner would take marks off for
-- [ ] Part 5/5: The night before: ask for a one-page cheat sheet of only what you got wrong this week
+- [x] Part 5/5: The night before: ask for a one-page cheat sheet of only what you got wrong this week
 
 ## Series 2: AI for job hunting (5 parts)
 - [ ] Part 1/5: Paste the job ad and your resume, ask which skills from the ad your resume never mentions

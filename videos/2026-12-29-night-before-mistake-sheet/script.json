@@ -1,0 +1,19 @@
+{
+"voice": "am_michael",
+"speed": 1.14,
+"lines": [
+{"s": 0, "x": "Exam tomorrow. Too many notes.", "gap": 0.1},
+{"s": 0, "x": "Don't reread all of them.", "gap": 0.35},
+{"s": 1, "x": "Paste what you got wrong this week, then ask:", "gap": 0.15},
+{"s": 1, "x": "", "say": "Make a one-page cheat sheet of my mistakes.", "gap": 0.1},
+{"s": 1, "x": "", "say": "One line each, with the right answer.", "gap": 0.35},
+{"s": 2, "x": "You get one page:", "gap": 0.1},
+{"s": 2, "x": "", "say": "Enzymes denature. They don't die.", "gap": 0.12},
+{"s": 2, "x": "", "say": "Osmosis moves water, not the solute.", "gap": 0.12},
+{"s": 2, "x": "", "say": "Mitosis: two identical cells. Meiosis: four different ones.", "gap": 0.45},
+{"s": 3, "x": "Read just this page tonight.", "gap": 0.2},
+{"s": 3, "x": "Check each line against your textbook.", "gap": 0.5},
+{"s": 4, "x": "New series tomorrow: AI for job hunting.", "gap": 0.12},
+{"s": 4, "x": "Follow so you don't miss it.", "gap": 1.5}
+]
+}
