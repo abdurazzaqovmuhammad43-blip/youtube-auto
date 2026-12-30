@@ -20,7 +20,7 @@
 - [x] Part 5/5: The night before: ask for a one-page cheat sheet of only what you got wrong this week
 
 ## Series 2: AI for job hunting (5 parts)
-- [ ] Part 1/5: Paste the job ad and your resume, ask which skills from the ad your resume never mentions
+- [x] Part 1/5: Paste the job ad and your resume, ask which skills from the ad your resume never mentions
 - [ ] Part 2/5: Rewrite one vague resume line into a result, using only facts you give it
 - [ ] Part 3/5: Mock interview: AI asks one question at a time for this exact job, then rates your answer
 - [ ] Part 4/5: Ask AI which questions you should ask the interviewer about this role

@@ -1,0 +1,19 @@
+{
+"voice": "am_michael",
+"speed": 1.14,
+"lines": [
+{"s": 0, "x": "No replies to your job applications?", "gap": 0.1},
+{"s": 0, "x": "Your resume may skip what the ad asks for.", "gap": 0.35},
+{"s": 1, "x": "Paste the job ad and your resume, then ask:", "gap": 0.15},
+{"s": 1, "x": "", "say": "Which skills in this ad does my resume never mention?", "gap": 0.1},
+{"s": 1, "x": "", "say": "List them in the ad's exact words.", "gap": 0.35},
+{"s": 2, "x": "You get the gaps:", "gap": 0.1},
+{"s": 2, "x": "", "say": "Pivot tables.", "gap": 0.12},
+{"s": 2, "x": "", "say": "A B testing.", "gap": 0.12},
+{"s": 2, "x": "", "say": "Presenting findings.", "gap": 0.45},
+{"s": 3, "x": "Add only the ones you've really done.", "gap": 0.2},
+{"s": 3, "x": "Skip the rest. Never invent a skill.", "gap": 0.5},
+{"s": 4, "x": "Part 2 tomorrow: turn a vague resume line into a result.", "gap": 0.12},
+{"s": 4, "x": "Follow so you don't miss it.", "gap": 1.5}
+]
+}
