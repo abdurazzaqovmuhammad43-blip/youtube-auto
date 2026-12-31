@@ -21,7 +21,7 @@
 
 ## Series 2: AI for job hunting (5 parts)
 - [x] Part 1/5: Paste the job ad and your resume, ask which skills from the ad your resume never mentions
-- [ ] Part 2/5: Rewrite one vague resume line into a result, using only facts you give it
+- [x] Part 2/5: Rewrite one vague resume line into a result, using only facts you give it
 - [ ] Part 3/5: Mock interview: AI asks one question at a time for this exact job, then rates your answer
 - [ ] Part 4/5: Ask AI which questions you should ask the interviewer about this role
 - [ ] Part 5/5: Write the thank-you email after the interview, mentioning one thing you actually discussed

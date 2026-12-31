@@ -1,0 +1,65 @@
+{
+"voice": "am_michael",
+"speed": 1.14,
+"lines": [
+{
+"s": 0,
+"x": "“Responsible for social media.”",
+"say": "Responsible for social media.",
+"gap": 0.1
+},
+{
+"s": 0,
+"x": "That line tells a recruiter nothing.",
+"gap": 0.35
+},
+{
+"s": 1,
+"x": "First, write down the facts you know.",
+"gap": 0.15
+},
+{
+"s": 1,
+"x": "",
+"say": "Three posts a week for a local bakery. My own photos. Followers grew from eight hundred to twenty-one hundred in six months.",
+"gap": 0.45
+},
+{
+"s": 2,
+"x": "Then paste the line and your facts, and ask:",
+"gap": 0.15
+},
+{
+"s": 2,
+"x": "",
+"say": "Rewrite this line as a result.",
+"gap": 0.1
+},
+{
+"s": 2,
+"x": "",
+"say": "Use only my facts. Don't add any numbers.",
+"gap": 0.35
+},
+{
+"s": 3,
+"x": "Same job. Now it shows a result.",
+"gap": 0.3
+},
+{
+"s": 3,
+"x": "Check every number came from you.",
+"gap": 0.5
+},
+{
+"s": 4,
+"x": "Part 3 tomorrow: a mock interview for your exact job.",
+"gap": 0.12
+},
+{
+"s": 4,
+"x": "Follow so you don't miss it.",
+"gap": 1.5
+}
+]
+}
