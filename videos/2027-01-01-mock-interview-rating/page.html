@@ -1,0 +1,103 @@
+<!doctype html><meta charset=utf8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#FFFDF6;overflow:hidden;font-family:"Inter Display",Inter;color:#181829;position:relative}
+#badge{position:absolute;left:70px;top:205px;height:66px;display:flex;align-items:center;gap:14px;background:#181829;color:#FFFDF6;border-radius:40px;padding:0 28px 4px;font-size:38px;font-weight:800;letter-spacing:-.4px;z-index:5}
+#badge b{color:#FFC93C}
+#cap{position:absolute;left:70px;top:298px;width:890px;font-size:88px;line-height:1.07;font-weight:800;letter-spacing:-2.2px;z-index:5}
+#cap.sm{font-size:70px;letter-spacing:-1.6px}
+#cap span{display:inline-block;margin-right:.24em}
+#ad{position:absolute;left:70px;top:580px;width:890px;background:#fff;border:5px solid #181829;border-radius:24px;box-shadow:12px 12px 0 #181829;padding:34px 40px 40px;transform-origin:0 0}
+#ad h6{font-size:26px;font-weight:800;letter-spacing:1.5px;color:#8d8a80}
+#ad h3{font-size:58px;font-weight:800;letter-spacing:-1.2px;margin-top:10px}
+#ad h4{font-size:30px;font-weight:800;margin-top:26px;color:#8d8a80}
+.li{font-size:46px;line-height:1.2;font-weight:700;letter-spacing:-.5px;margin-top:12px;padding:6px 14px 10px;border-radius:14px}
+.bar{height:20px;border-radius:10px;background:#ebe8df;margin-top:24px}
+#tag{position:absolute;left:330px;top:-70px;background:#FF5C38;color:#FFFDF6;font-size:40px;font-weight:800;padding:14px 28px 20px;border-radius:20px;white-space:nowrap;box-shadow:6px 6px 0 #181829}
+#chairs{position:absolute;left:70px;top:1250px;width:890px;display:flex;gap:30px}
+.ch{flex:1;height:200px;border-radius:28px;border:5px dashed #b9b5aa;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:38px;font-weight:800;color:#8d8a80}
+.ch b{font-size:70px;line-height:1}
+.ch.on{border:5px solid #181829;background:#FFC93C;color:#181829;box-shadow:8px 8px 0 #181829}
+#card{position:absolute;left:70px;top:900px;width:890px;background:#181829;color:#FFFDF6;border-radius:36px;padding:36px 48px 44px;box-shadow:12px 12px 0 #FFC93C}
+#card h4{font-size:32px;font-weight:800;letter-spacing:.8px;color:#FFC93C}
+.at{display:inline-block;margin-top:20px;background:#2d2d45;border-radius:16px;padding:10px 20px 14px;font-size:34px;font-weight:700}
+.pl{font-size:52px;line-height:1.15;font-weight:800;letter-spacing:-1px;min-height:60px;margin-top:20px}
+#q{position:absolute;left:70px;top:720px;width:890px;background:#FFC93C;border:5px solid #181829;border-radius:32px;box-shadow:12px 12px 0 #181829;padding:30px 44px 40px}
+#q small,#ans small{font-size:28px;font-weight:800;letter-spacing:1.5px}
+#q div{font-size:62px;line-height:1.1;font-weight:800;letter-spacing:-1.4px;margin-top:12px}
+#src{display:inline-block;margin-top:22px;background:#181829;color:#FFFDF6;border-radius:14px;padding:6px 18px 10px;font-size:32px;font-weight:700}
+#ans{position:absolute;left:70px;top:1150px;width:890px;background:#fff;border:5px solid #181829;border-radius:32px;padding:30px 44px 40px;min-height:250px}
+#ans small{color:#8d8a80}
+#ans div{font-size:56px;line-height:1.15;font-weight:700;letter-spacing:-.8px;margin-top:12px;min-height:130px}
+#sc{position:absolute;left:70px;top:560px;width:890px;background:#fff;border:5px solid #181829;border-radius:32px;box-shadow:12px 12px 0 #181829;padding:34px 44px 40px}
+#sc h4{font-size:28px;font-weight:800;letter-spacing:1.5px;color:#8d8a80}
+#sc .a{font-size:40px;line-height:1.2;font-weight:700;color:#8d8a80;margin-top:10px}
+#num{display:flex;align-items:baseline;gap:10px;margin-top:18px;font-weight:800}
+#num b{font-size:128px;line-height:1;letter-spacing:-5px;color:#FF5C38}#num span{font-size:60px;color:#8d8a80}
+#seg{display:flex;gap:10px;margin-top:16px}#seg i{flex:1;height:38px;border-radius:10px;background:#ebe8df}
+.mi{display:flex;align-items:center;gap:22px;margin-top:14px;font-size:50px;font-weight:800;letter-spacing:-.8px}
+.mi b{width:68px;height:68px;border-radius:34px;background:#FF5C38;color:#FFFDF6;display:flex;align-items:center;justify-content:center;font-size:44px;flex:none}
+#tip{margin-top:26px;background:#181829;color:#FFFDF6;border-radius:22px;padding:22px 30px 28px;font-size:40px;line-height:1.2;font-weight:700}
+#tip em{font-style:normal;color:#FFC93C;font-weight:800}
+#next{position:absolute;left:70px;top:1340px;display:flex;gap:18px}
+#next div{height:96px;border-radius:48px;background:#181829;color:#FFFDF6;display:flex;align-items:center;gap:12px;padding:0 32px 5px;font-size:42px;font-weight:800}
+#next div b{color:#FFC93C}
+#s4 .p{position:absolute;left:70px;top:740px;width:890px;background:#181829;color:#FFFDF6;border-radius:44px;padding:48px 54px 54px}
+#s4 .p small{display:inline-block;background:#FFC93C;color:#181829;border-radius:14px;padding:6px 22px 10px;font-size:40px;font-weight:800}
+#s4 .p div{margin-top:24px;font-size:80px;line-height:1.05;font-weight:800;letter-spacing:-2px}
+#fol{position:absolute;left:70px;top:1240px;height:120px;border-radius:60px;background:#FF5C38;color:#FFFDF6;display:flex;align-items:center;padding:0 54px 6px;font-size:62px;font-weight:800;letter-spacing:-1px}
+#s4 .n{position:absolute;left:470px;top:1230px;display:flex;align-items:center;gap:12px;font-size:56px;font-weight:800}
+</style>
+<div id=badge><b>AI for job hunting</b>· Part 3/5</div><div id=cap></div>
+<div id=ad><div id=tag>Interview: tomorrow 10:00</div><h6>JOB AD</h6><h3>Shop assistant</h3><h4>You will</h4>
+<div class=li id=hl>• Handle customer complaints</div><div class=li>• Work the till</div><div class="li x">• Keep shelves stocked</div><div class="bar x" style="width:78%"></div><div class="bar x" style="width:58%"></div></div>
+<div id=chairs><div class=ch id=c0><b>?</b>Interviewer</div><div class="ch on" id=c1><b>🙋</b>You</div></div>
+<div id=card><h4>YOUR PROMPT</h4><div class=at>📎 the job ad</div><div class=pl id=p0></div><div class=pl id=p1></div></div>
+<div id=q><small>QUESTION 1</small><div>Tell me about a time you handled an angry customer.</div><span id=src>from: “Handle customer complaints”</span></div>
+<div id=ans><small>YOUR ANSWER</small><div id=at></div></div>
+<div id=sc><h4>YOUR ANSWER</h4><div class=a>“I'm good with people and I always stay calm.”</div>
+<div id=num><b>4</b><span>/ 10</span></div><div id=seg><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class=mi><b>✗</b>No real example</div><div class=mi><b>✗</b>No result</div>
+<div id=tip>Try again: <em>what happened</em> → <em>what you did</em> → <em>how it ended</em></div></div>
+<div id=next><div><b>↻</b>Answer again</div><div><b>→</b>Question 2</div></div>
+<div id=s4><div class=p><small>Part 4 tomorrow</small><div>What to ask the interviewer</div></div><div id=fol>Follow</div><div class=n><canvas id=lg width=120 height=120></canvas>ToolSnack</div></div>
+<script>
+const D=__D__,C=D.cues,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},bump=x=>Math.sin(Math.PI*cl(x)),L=(a,b,g)=>a+(b-a)*g;
+{const x=$('#lg').getContext('2d'),P=[[0,0],[0,84],[20,66],[34,98],[51,90],[37,60],[64,60]],s=1.05;x.translate(14,6);x.scale(s,s);x.lineJoin='round';x.lineWidth=10;x.beginPath();P.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fillStyle=x.strokeStyle='#181829';x.fill();x.stroke();const d=(c,a)=>{x.fillStyle=c;a.forEach(([u,v,r])=>{x.beginPath();x.arc(u,v,r,0,7);x.fill()})};d('#FFC93C',[[49,25,13],[60,40,12],[40,14,9]]);d('#FF5C38',[[62,18,4.2],[74,30,3],[55,5,2.8]])}
+const P=['Interview me for this job. One question at a time.','Wait for my answer. Then rate it out of 10 and say what\'s missing.'];
+const AN="I'm good with people and I always stay calm.";
+let last=-1;const sh=(e,v)=>(typeof e=='string'?$(e):e).style.display=v?'':'none';
+const type=(s,a)=>s.slice(0,Math.round(s.length*cl(a)))+(a>0&&a<1&&Math.floor(t0*4)%2?'|':'');let t0=0;
+function render(t){t0=t;
+ let i=0;C.forEach((c,j)=>{if(t>=c.a-.12)i=j});const s=C[i].s;let ci=i;while(!C[ci].x)ci--;const c=C[ci],w=c.x.split(' ');
+ if(ci!=last){$('#cap').innerHTML=w.map(x=>`<span>${x}</span>`).join('');$('#cap').className=c.x.length>30?'sm':'';last=ci}
+ const tot=w.reduce((s,x)=>s+x.length+2,0);let acc=0;[...$('#cap').children].forEach((e,j)=>{const ts=c.a+(c.b-c.a)*acc/tot-.06;acc+=w[j].length+2;e.style.opacity=ci==0?1:.22+.78*cl((t-ts)/.08)});
+ document.body.style.background=s==4?'#FFC93C':'#FFFDF6';
+ // ad
+ const ad=$('#ad');sh(ad,s<=1);const g1=eio((t-C[2].a+.1)/.5);
+ $$('#ad .x').forEach(e=>sh(e,s==0));
+ ad.style.transform=s==1?`translate(${L(0,40,g1)}px,${L(0,-20,g1)}px) scale(${L(1,.7,g1)})`:`translateY(${5*Math.sin(t*1.7)}px)`;
+ sh('#tag',s==0);$('#tag').style.transform=`rotate(3deg) scale(${bk((t-.15)/.35)})`;
+ $('#hl').style.background='transparent';
+ // chairs
+ sh('#chairs',s==0);const cc=eo((t-C[1].a-.3)/.4);const c0=$('#c0');
+ if(t>C[1].a+.3){c0.className='ch on';c0.innerHTML='<b>🤖</b>AI interviewer';c0.style.transform=`scale(${bk((t-C[1].a-.3)/.35)})`}else{c0.className='ch';c0.innerHTML='<b>?</b>Interviewer';c0.style.transform=''}
+ // prompt
+ sh('#card',s==1);if(s==1){const n=$('#card'),a=C[2].a+.25;n.style.opacity=eo((t-a)/.25);n.style.transform=`translateY(${80*(1-eo((t-a)/.4))}px)`;
+  $('.at').style.transform=`scale(${bk((t-a-.4)/.3)})`;
+  P.forEach((f,j)=>{const k=C[3+j];$('#p'+j).textContent=type(f,(t-k.a)/((k.b-k.a)*.9))})}
+ // question + answer
+ sh('#q',s==2);sh('#ans',s==2);if(s==2){const a=C[5].a;$('#q').style.transform=`rotate(-1.5deg) scale(${bk((t-a+.05)/.4)})`;
+  $('#src').style.opacity=eo((t-a-.6)/.3);
+  const b=C[7].a,ap=eo((t-a-.9)/.35);$('#ans').style.opacity=ap;$('#ans').style.transform=`translateY(${60*(1-ap)}px)`;$('#ans').style.borderColor=t>b-.1?'#181829':'#b9b5aa';
+  $('#at').textContent=t<b?(Math.floor(t*3)%2?'|':''):type(AN,(t-b-.2)/1.6)}
+ // score
+ sh('#sc',s==3);sh('#next',s==3);if(s==3){$('#next').style.top=($('#sc').getBoundingClientRect().bottom+28)+'px';const a=C[8].a;$('#sc').style.transform=`scale(${.92+.08*bk((t-a+.1)/.35)})`;
+  const f=eo((t-a-.2)/.6);$('#num b').textContent=Math.round(4*f);
+  $$('#seg i').forEach((e,j)=>e.style.background=j<4&&f*4>j+.3?'#FF5C38':'#ebe8df');
+  const sp=C[8].b-C[8].a;$$('.mi').forEach((e,j)=>{const ts=a+sp*(j?.78:.42);e.style.opacity=eo((t-ts)/.2);e.querySelector('b').style.transform=`scale(${bk((t-ts)/.3)})`});
+  const b=C[9].a;$('#tip').style.opacity=eo((t-b)/.25);
+  $$('#next div').forEach((e,j)=>{const ts=b+(C[9].b-b)*(j?.7:.3);e.style.opacity=eo((t-ts)/.2);e.style.transform=`scale(${bk((t-ts)/.3)})`})}
+ sh('#s4',s==4);if(s==4){const a=C[10].a;$('#s4 .p').style.transform=`scale(${.9+.1*bk((t-a+.12)/.35)})`;
+  const b=C[11].a;$('#fol').style.transform=`scale(${bk((t-b+.1)/.35)*(1+.05*bump((t-b-.6)/.5))})`;$('#s4 .n').style.opacity=eo((t-b-.3)/.3)}
+}
+render(0)</script>

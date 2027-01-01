@@ -1,0 +1,18 @@
+{
+"voice": "am_michael",
+"speed": 1.14,
+"lines": [
+{"s": 0, "x": "Interview tomorrow. No one to practice with?", "gap": 0.1},
+{"s": 0, "x": "Let AI interview you for this exact job.", "gap": 0.35},
+{"s": 1, "x": "Paste the job ad and ask:", "gap": 0.15},
+{"s": 1, "x": "", "say": "Interview me for this job. One question at a time.", "gap": 0.1},
+{"s": 1, "x": "", "say": "Wait for my answer. Then rate it out of ten and say what's missing.", "gap": 0.4},
+{"s": 2, "x": "The question comes from the ad.", "gap": 0.1},
+{"s": 2, "x": "", "say": "Tell me about a time you handled an angry customer.", "gap": 0.3},
+{"s": 2, "x": "Answer like you're in the room.", "gap": 0.35},
+{"s": 3, "x": "Four out of ten: no real example, no result.", "gap": 0.25},
+{"s": 3, "x": "Fix it, answer again, then ask for the next question.", "gap": 0.5},
+{"s": 4, "x": "Part 4 tomorrow: what to ask the interviewer.", "gap": 0.12},
+{"s": 4, "x": "Follow so you don't miss it.", "gap": 1.5}
+]
+}
